@@ -6,16 +6,17 @@
 ---
 
 ## Status Saat Ini
-- **Phase Aktif:** `Phase 1 — Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III` *(Menunggu finalisasi data 20 supplier riil sebelum Approve Phase 1)*
-- **Status Approval:** Phase 0 telah **Approved**; Phase 1 hampir selesai — saat ini sedang menindaklanjuti penggantian 25 supplier dummy menjadi **20 supplier riil Muara Baru**.
+- **Phase Aktif:** `Phase 1 — Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III` *(Menunggu Review & Approve Phase 1 dari User)*
+- **Status Approval:** Phase 0 telah **Approved**; seluruh pekerjaan **Phase 1** telah selesai difinalisasi dengan **20 supplier riil Muara Baru**.
 - **Progres Terbaru (23 Nov 2026):**
-  - BAB III sudah dirapikan (deskripsi 17 gambar di `3.4.2`, `3.4.3`, `3.5`; penyeragaman font TNR 12pt, Justify, spasi 1.5, indent 1,27 cm, lebar diagram 13,21 cm; perbaikan penomoran `Tabel 2.1–2.5` & `Gambar 2.1`; penambahan **Daftar Isi**, **Daftar Tabel**, dan **Daftar Gambar**).
-  - **20 data supplier riil** (nama gudang & nomor telepon) sudah disimpan di `docs/supplier_riil_muara_baru.md`.
-- **Rencana Kerja Sesi Berikutnya (Saat User Kembali):**
-  1. Lengkapi data **alamat dummy kawasan Muara Baru** dan **ketersediaan jenis ikan** (dari 8 jenis ikan) untuk ke-20 supplier riil di `docs/supplier_riil_muara_baru.md`.
-  2. Hitung ulang perhitungan manual TOPSIS (`docs/data_dan_perhitungan_topsis.md` & `docs/topsis_dataset.json`) menggunakan 20 supplier riil tersebut.
-  3. Perbarui `Tabel 3.2`, `Tabel 3.5–3.10`, narasi terkait (25 → 20 supplier), serta wireframe/diagram jika menyebut angka 25 supplier pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx`.
-  4. Review akhir → **Approve Phase 1** → Commit & push ke GitHub → Lanjut **Phase 2** di New Conversation.
+  - Data **20 supplier riil Muara Baru** dilengkapi alamat kawasan Muara Baru dan ketersediaan 8 jenis ikan di `docs/supplier_riil_muara_baru.md`.
+  - Perhitungan manual TOPSIS untuk sampel **Ikan Salem (14 supplier penyedia dari 20 gudang)** dihitung ulang dan disimpan di `docs/data_dan_perhitungan_topsis.md` dan `docs/topsis_dataset.json` (Peringkat #1: **Gudang ATS (S17)**, $V_i = 0{,}8702$).
+  - Wireframe HTML & PNG (`02_dashboard`, `03_data_supplier`, `05_penilaian_topsis`, `06_hasil_laporan`, `07_cetak_laporan_pdf`) diperbarui dan dirender ulang agar sinkron dengan 20 supplier riil.
+  - **BAB III** pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx` diperbarui (`Tabel 3.2`, `Tabel 3.5–3.10`, narasi 20/14 supplier, Daftar Tabel, serta 5 gambar wireframe tertanam).
+- **Langkah Berikutnya:**
+  1. User melakukan review akhir dan memberikan **Approve Phase 1**.
+  2. Persiapan/instalasi skill (Laravel, UI/Bootstrap, Testing) sebelum masuk **Phase 2**.
+  3. Commit & push ke GitHub → Buka **New Conversation** untuk **Phase 2**.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
@@ -38,7 +39,7 @@
 - [x] Review & approval wireframe oleh user (7 wireframe modern approved)
 - [x] Buat pemodelan ERD, LRS, dan UML (Use Case, Activity, Sequence, Class Diagram) di `diagrams/` (`diagrams/pemodelan_sistem.md`, `diagrams/html/`, `diagrams/img/`)
 - [x] Tulis & update **BAB III** pada dokumen `.docx`
-- [ ] **Pengingat Wajib:** Ingatkan user untuk menginstal/menambahkan skill (Laravel, UI/Bootstrap, Testing) sebelum masuk Phase 2
+- [x] **Pengingat Wajib:** Ingatkan user untuk menginstal/menambahkan skill (Laravel, UI/Bootstrap, Testing) sebelum masuk Phase 2
 - [ ] **Approval User untuk Phase 1** → Commit → *Ganti ke New Conversation untuk Phase 2*
 
 ### Phase 2: Implementasi Website (Laravel + MySQL) & Automated Testing *(New Conversation)*
