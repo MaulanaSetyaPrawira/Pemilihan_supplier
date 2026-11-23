@@ -6,17 +6,14 @@
 ---
 
 ## Status Saat Ini
-- **Phase Aktif:** `Phase 1 — Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III` *(Menunggu Review & Approve Phase 1 dari User)*
-- **Status Approval:** Phase 0 telah **Approved**; seluruh pekerjaan **Phase 1** telah selesai difinalisasi dengan **20 supplier riil Muara Baru**.
+- **Phase Aktif:** `Phase 2 — Implementasi Website (Laravel + MySQL) & Automated Testing` *(Siap dimulai di New Conversation)*
+- **Status Approval:** Phase 0 & Phase 1 telah **Approved** dan di-push ke GitHub.
 - **Progres Terbaru (23 Nov 2026):**
-  - Data **20 supplier riil Muara Baru** dilengkapi alamat kawasan Muara Baru dan ketersediaan 8 jenis ikan di `docs/supplier_riil_muara_baru.md`.
-  - Perhitungan manual TOPSIS untuk sampel **Ikan Salem (14 supplier penyedia dari 20 gudang)** dihitung ulang dan disimpan di `docs/data_dan_perhitungan_topsis.md` dan `docs/topsis_dataset.json` (Peringkat #1: **Gudang ATS (S17)**, $V_i = 0{,}8702$).
-  - Wireframe HTML & PNG (`02_dashboard`, `03_data_supplier`, `05_penilaian_topsis`, `06_hasil_laporan`, `07_cetak_laporan_pdf`) diperbarui dan dirender ulang agar sinkron dengan 20 supplier riil.
-  - **BAB III** pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx` diperbarui (`Tabel 3.2`, `Tabel 3.5–3.10`, narasi 20/14 supplier, Daftar Tabel, serta 5 gambar wireframe tertanam).
-- **Langkah Berikutnya:**
-  1. User melakukan review akhir dan memberikan **Approve Phase 1**.
-  2. Persiapan/instalasi skill (Laravel, UI/Bootstrap, Testing) sebelum masuk **Phase 2**.
-  3. Commit & push ke GitHub → Buka **New Conversation** untuk **Phase 2**.
+  - Seluruh item **Phase 1** selesai: 20 data supplier riil Muara Baru, hitung ulang manual TOPSIS (Ikan Salem, 14 supplier penyedia), pembaruan 5 wireframe HTML/PNG, dan pembaruan BAB III pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx`.
+- **Langkah Berikutnya (Di New Conversation — Phase 2):**
+  1. Pastikan skill **Laravel**, **UI/Bootstrap**, dan **Testing** sudah terpasang sebelum mulai coding.
+  2. Setup project Laravel + Bootstrap + MySQL di `app/`.
+  3. Implementasi migrasi database, seeder 20 supplier riil + 5 kriteria + sub-kriteria, fitur CRUD, perhitungan TOPSIS, laporan PDF, dan **automated test** per modul.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
@@ -33,14 +30,14 @@
 - [x] Audit & revisi BAB II pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx`
 - [x] **Approval User untuk Phase 0** → Commit → *Ganti ke New Conversation untuk Phase 1*
 
-### Phase 1: Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III *(New Conversation)*
+### Phase 1: Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III *(Selesai — Approved)*
 - [x] Kumpulkan/verifikasi data riil supplier Muara Baru, skor bobot 1–5 pemilik, dan hitung manual TOPSIS 5 kriteria di `docs/` (25 supplier dummy Muara Baru, bobot `[5,4,4,4,3]`, `docs/data_dan_perhitungan_topsis.md` & `docs/topsis_dataset.json`)
 - [x] Buat wireframe terpisah per halaman dalam format HTML (`wireframes/html/`) dan gambar (`wireframes/img/`) (7 halaman: `01_login` s.d. `07_cetak_laporan_pdf`)
 - [x] Review & approval wireframe oleh user (7 wireframe modern approved)
 - [x] Buat pemodelan ERD, LRS, dan UML (Use Case, Activity, Sequence, Class Diagram) di `diagrams/` (`diagrams/pemodelan_sistem.md`, `diagrams/html/`, `diagrams/img/`)
 - [x] Tulis & update **BAB III** pada dokumen `.docx`
 - [x] **Pengingat Wajib:** Ingatkan user untuk menginstal/menambahkan skill (Laravel, UI/Bootstrap, Testing) sebelum masuk Phase 2
-- [ ] **Approval User untuk Phase 1** → Commit → *Ganti ke New Conversation untuk Phase 2*
+- [x] **Approval User untuk Phase 1** → Commit → *Ganti ke New Conversation untuk Phase 2*
 
 ### Phase 2: Implementasi Website (Laravel + MySQL) & Automated Testing *(New Conversation)*
 - [ ] Setup project Laravel + Bootstrap + MySQL di `app/`
