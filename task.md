@@ -6,8 +6,16 @@
 ---
 
 ## Status Saat Ini
-- **Phase Aktif:** `Phase 1 — Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III`
-- **Status Approval:** Phase 0 telah **Approved**; siap memulai Phase 1 di New Conversation.
+- **Phase Aktif:** `Phase 1 — Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III` *(Menunggu finalisasi data 20 supplier riil sebelum Approve Phase 1)*
+- **Status Approval:** Phase 0 telah **Approved**; Phase 1 hampir selesai — saat ini sedang menindaklanjuti penggantian 25 supplier dummy menjadi **20 supplier riil Muara Baru**.
+- **Progres Terbaru (23 Nov 2026):**
+  - BAB III sudah dirapikan (deskripsi 17 gambar di `3.4.2`, `3.4.3`, `3.5`; penyeragaman font TNR 12pt, Justify, spasi 1.5, indent 1,27 cm, lebar diagram 13,21 cm; perbaikan penomoran `Tabel 2.1–2.5` & `Gambar 2.1`; penambahan **Daftar Isi**, **Daftar Tabel**, dan **Daftar Gambar**).
+  - **20 data supplier riil** (nama gudang & nomor telepon) sudah disimpan di `docs/supplier_riil_muara_baru.md`.
+- **Rencana Kerja Sesi Berikutnya (Saat User Kembali):**
+  1. Lengkapi data **alamat dummy kawasan Muara Baru** dan **ketersediaan jenis ikan** (dari 8 jenis ikan) untuk ke-20 supplier riil di `docs/supplier_riil_muara_baru.md`.
+  2. Hitung ulang perhitungan manual TOPSIS (`docs/data_dan_perhitungan_topsis.md` & `docs/topsis_dataset.json`) menggunakan 20 supplier riil tersebut.
+  3. Perbarui `Tabel 3.2`, `Tabel 3.5–3.10`, narasi terkait (25 → 20 supplier), serta wireframe/diagram jika menyebut angka 25 supplier pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx`.
+  4. Review akhir → **Approve Phase 1** → Commit & push ke GitHub → Lanjut **Phase 2** di New Conversation.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
