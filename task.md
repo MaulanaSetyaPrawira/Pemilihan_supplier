@@ -8,12 +8,12 @@
 ## Status Saat Ini
 - **Phase Aktif:** `Phase 2 — Implementasi Website (Laravel + MySQL) & Automated Testing` *(Siap dimulai di New Conversation)*
 - **Status Approval:** Phase 0 & Phase 1 telah **Approved** dan di-push ke GitHub.
-- **Progres Terbaru (23 Nov 2026):**
-  - Seluruh item **Phase 1** selesai: 20 data supplier riil Muara Baru, hitung ulang manual TOPSIS (Ikan Salem, 14 supplier penyedia), pembaruan 5 wireframe HTML/PNG, dan pembaruan BAB III pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx`.
+- **Progres Terbaru (30 Nov 2026):**
+  - Pembaruan **25 data supplier riil Muara Baru** (nama gudang, no. HP, ketersediaan ikan), hitung ulang manual TOPSIS (Ikan Salem, **15 supplier** penyedia; peringkat 1 `S04 — PT AH (Andrian Halim)` = `0.8720`), pembaruan 5 wireframe HTML/PNG, serta pembaruan BAB III pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx` (Tabel 3.2 menggunakan 3 kolom: Kode, Nama Supplier, Jenis Ikan Tersedia tanpa Alamat/No. HP).
 - **Langkah Berikutnya (Di New Conversation — Phase 2):**
   1. Pastikan skill **Laravel**, **UI/Bootstrap**, dan **Testing** sudah terpasang sebelum mulai coding.
   2. Setup project Laravel + Bootstrap + MySQL di `app/`.
-  3. Implementasi migrasi database, seeder 20 supplier riil + 5 kriteria + sub-kriteria, fitur CRUD, perhitungan TOPSIS, laporan PDF, dan **automated test** per modul.
+  3. Implementasi migrasi database, seeder 25 supplier riil + 5 kriteria + sub-kriteria, fitur CRUD, perhitungan TOPSIS, laporan PDF, dan **automated test** per modul.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
@@ -31,7 +31,7 @@
 - [x] **Approval User untuk Phase 0** → Commit → *Ganti ke New Conversation untuk Phase 1*
 
 ### Phase 1: Data Riil, Wireframe (HTML & IMG), Pemodelan (UML/ERD), & BAB III *(Selesai — Approved)*
-- [x] Kumpulkan/verifikasi data riil supplier Muara Baru, skor bobot 1–5 pemilik, dan hitung manual TOPSIS 5 kriteria di `docs/` (25 supplier dummy Muara Baru, bobot `[5,4,4,4,3]`, `docs/data_dan_perhitungan_topsis.md` & `docs/topsis_dataset.json`)
+- [x] Kumpulkan/verifikasi data riil supplier Muara Baru, skor bobot 1–5 pemilik, dan hitung manual TOPSIS 5 kriteria di `docs/` (25 supplier riil Muara Baru, bobot `[5,4,4,4,3]`, `docs/data_dan_perhitungan_topsis.md` & `docs/topsis_dataset.json`)
 - [x] Buat wireframe terpisah per halaman dalam format HTML (`wireframes/html/`) dan gambar (`wireframes/img/`) (7 halaman: `01_login` s.d. `07_cetak_laporan_pdf`)
 - [x] Review & approval wireframe oleh user (7 wireframe modern approved)
 - [x] Buat pemodelan ERD, LRS, dan UML (Use Case, Activity, Sequence, Class Diagram) di `diagrams/` (`diagrams/pemodelan_sistem.md`, `diagrams/html/`, `diagrams/img/`)
