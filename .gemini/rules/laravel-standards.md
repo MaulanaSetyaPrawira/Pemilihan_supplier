@@ -10,11 +10,13 @@
 
 ## Naming Conventions
 
-### Models (Singular, PascalCase)
-- `User`, `Supplier`, `Kriteria`, `SubKriteria`, `Penilaian`, `HasilTopsis`, `JenisIkan`
+### Models (Singular, PascalCase — 6 Tabel Sesuai `01_erd.html`)
+- `User`, `Supplier`, `Kriteria`, `SubKriteria`, `Penilaian`, `HasilTopsis`
+- Ketersediaan 8 jenis ikan disimpan pada kolom `suppliers.jenis_ikan` serta kolom `jenis_ikan` pada `penilaians` dan `hasil_topsis`.
 
 ### Controllers (Singular + Controller, Resource pattern)
-- `SupplierController`, `KriteriaController`, `PenilaianController`, `HasilTopsisController`, `LaporanController`
+- `AuthController` (Login, Logout, Ganti Password — tanpa fitur lupa password)
+- `DashboardController`, `SupplierController`, `KriteriaController`, `PenilaianController`, `HasilTopsisController`, `LaporanController`
 - Use Resource Controllers (`index`, `create`, `store`, `show`, `edit`, `update`, `destroy`) for CRUD.
 
 ### Migrations (snake_case, plural table names)
@@ -31,6 +33,20 @@
 - `resources/views/laporan/hasil.blade.php`
 
 ## Code Structure Rules
+
+### General & Hygiene Rules
+- **TOPSIS Service:** Seluruh logika perhitungan TOPSIS dipisah di satu Service class (`App\Services\TopsisService`), bukan di controller.
+- **Validasi & Otorisasi:** Validasi wajib lewat Form Request (`StoreSupplierRequest`, `StorePenilaianRequest`, dll.). Hak akses wajib lewat Middleware atau Policy.
+- **Database Access:** Gunakan Eloquent ORM, bukan query mentah (*raw SQL*).
+- **Pagination & Pencarian:** Wajib dijalankan di server (query Eloquent `paginate()` / `where()`), dilarang memuat seluruh data ke browser lalu menyaringnya di sisi klien.
+- **Kebersihan Kode:** Tidak ada kode mati (*dead code*), komentar `TODO`, atau teks `Lorem ipsum`.
+- **Kepatuhan Token Desain:** Warna, radius, bayangan, ukuran font, dan ikon hanya boleh diambil dari token dan daftar di `DESIGN.md`. Dilarang menulis nilai styling baru secara *hardcoded* di view.
+
+### Localization, Formatting, & UI Copy
+- **Zona Waktu & Locale:** `Asia/Jakarta`, locale `id`.
+- **Format Angka & Tanggal:** Angka perhitungan TOPSIS tampil 4 desimal dengan **koma** sebagai pemisah desimal (contoh: `0,8720`). Format tanggal: `"30 Nov 2026"`, format periode: `"November 2026"`.
+- **Bahasa & Istilah Baku:** Semua teks antarmuka wajib Bahasa Indonesia dengan kalimat pendek dan aktif. Gunakan istilah baku: **Supplier**, **Penilaian**, **Periode**, **Bobot**, **Kriteria**, **Peringkat**, **Nilai Preferensi**.
+- **Pesan Error Spesifik:** Pesan error wajib spesifik dan menyebut nama field (contoh: `"Kode supplier sudah dipakai."`). Dilarang memakai pesan generik seperti `"Terjadi kesalahan."`.
 
 ### Controllers
 - Thin controllers. Business logic (especially TOPSIS calculation) goes in a **Service class**.
@@ -79,15 +95,16 @@
 
 ### Migrations
 - Always include `down()` method for rollback.
-- Use appropriate column types: `string` for names, `enum` or `string` for types, `decimal(8,4)` for TOPSIS scores.
+- Use appropriate column types: `string` for names, `enum` or `string` for types, `decimal(8,4)` for `kriterias.bobot_normalisasi`, and `decimal(10,6)` for `hasil_topsis` (`d_plus`, `d_minus`, `nilai_preferensi`) sesuai Tabel 3.12 BAB III.
+- Tabel `hasil_topsis` wajib menyimpan kolom `bobot_snapshot` (JSON) dan timestamp (`created_at`) agar halaman hasil & riwayat menampilkan bobot historis yang digunakan saat perhitungan.
 - Add foreign key constraints with `onDelete('cascade')` where appropriate.
 
 ### Seeders
-- Seed the 25 real suppliers from `docs/topsis_dataset.json`.
+- Seed 2 akun default (`Pemilik` dan `Admin`) untuk demo dan pengujian.
+- Seed the 25 real suppliers from `docs/topsis_dataset.json` beserta kolom `jenis_ikan` masing-masing.
 - Seed the 5 criteria with Likert scores and normalized weights.
 - Seed sub-criteria (5 scales per criterion).
-- Seed 8 fish types and supplier-fish availability mapping.
-- Seed a sample penilaian for Ikan Salem as demo data.
+- Seed a sample penilaian & hasil TOPSIS for Ikan Salem (15 supplier) as demo data.
 
 ## Security
 - Authentication via Laravel's built-in auth (Breeze or manual).

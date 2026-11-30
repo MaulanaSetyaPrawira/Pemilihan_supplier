@@ -41,7 +41,7 @@
 - **Pembobotan**: Ditentukan langsung oleh pemilik Rumah Cue menggunakan skala Likert 1–5 dan dinormalisasi ($\sum w_j = 1$, dengan $w_j = s_j / \sum s_k$), tanpa metode pembobotan lain (bukan AHP).
 - **Lima Kriteria Penilaian**:
   1. **C1**: Kualitas dan kesegaran ikan (*Benefit*) — skala angka.
-  2. **C2**: Harga ikan per kilogram (*Cost*) — dalam rupiah per kg.
+  2. **C2**: Harga ikan per kilogram (*Cost*) — skala 1–5 (1 = Sangat Murah s.d. 5 = Sangat Mahal).
   3. **C3**: Ketepatan waktu pengiriman (*Benefit*) — skala angka.
   4. **C4**: Ketersediaan stok ikan (*Benefit*) — skala angka.
   5. **C5**: Responsivitas dan kemudahan komunikasi (*Benefit*) — skala angka.
