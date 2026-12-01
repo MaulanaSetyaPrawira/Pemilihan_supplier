@@ -6,14 +6,15 @@
 ---
 
 ## Status Saat Ini
-- **Phase Aktif:** `Phase 2 — Implementasi Website (Laravel + MySQL) & Automated Testing` *(Siap dimulai di New Conversation)*
-- **Status Approval:** Phase 0 & Phase 1 telah **Approved** dan di-push ke GitHub.
-- **Progres Terbaru (30 Nov 2026):**
-  - Pembaruan **25 data supplier riil Muara Baru** (nama gudang, no. HP, ketersediaan ikan), hitung ulang manual TOPSIS (Ikan Salem, **15 supplier** penyedia; peringkat 1 `S04 — PT AH (Andrian Halim)` = `0.8720`), pembaruan 5 wireframe HTML/PNG, serta pembaruan BAB III pada `Skripsi_Maulana_BAB_I_II_Revisi (1).docx` (Tabel 3.2 menggunakan 3 kolom: Kode, Nama Supplier, Jenis Ikan Tersedia tanpa Alamat/No. HP).
-- **Langkah Berikutnya (Di New Conversation — Phase 2):**
-  1. Pastikan skill **Laravel**, **UI/Bootstrap**, dan **Testing** sudah terpasang sebelum mulai coding.
-  2. Setup project Laravel + Bootstrap + MySQL di `app/`.
-  3. Implementasi migrasi database, seeder 25 supplier riil + 5 kriteria + sub-kriteria, fitur CRUD, perhitungan TOPSIS, laporan PDF, dan **automated test** per modul.
+- **Phase Aktif:** `Phase 3 — Pengujian Sistem (Black Box & White Box) & Penulisan BAB IV` *(Siap dimulai di New Conversation)*
+- **Status Approval:** Phase 0, Phase 1, dan Phase 2 telah **Approved** dan di-push ke GitHub.
+- **Progres Terbaru (1 Des 2026):**
+  - **Phase 2 Selesai & Approved:** Setup Laravel 13 + DomPDF + MySQL (`spk_topsis_rumah_cue`) di `app/`, dengan aset Bootstrap 5, Phosphor Icons, SweetAlert2, dan Plus Jakarta Sans dibundel lokal di `app/public/vendor/`.
+  - Migrasi & Seeder lengkap: 2 akun (`pemilik@rumahcue.id`, `admin@rumahcue.id`), 8 jenis ikan, 25 supplier riil Muara Baru, 5 kriteria, 25 sub-kriteria, dan sampel penilaian Ikan Salem (15 supplier).
+  - Implementasi `TopsisService`, Form Request, Middleware role `pemilik`, 7 Controller, Blade views sesuai `DESIGN.md`, halaman error (`403`, `404`, `419`, `500`), cetak PDF, serta launcher [aplikasi.bat](file:///C:/Skripsi_maul/aplikasi.bat).
+  - Automated Testing (PHPUnit): **17 test / 301 assertions PASSED** (White Box `TopsisServiceTest` cocok dengan hitung manual `S04 = 0,8720` + Black Box `AuthTest`, `SupplierTest`, `KriteriaBobotTest`, `PenilaianDanLaporanTest`, `ExampleTest`).
+- **Langkah Berikutnya:**
+  - Buka **New Conversation** untuk **Phase 3**: dokumentasi Black Box & White Box Testing, pengambilan screenshot aplikasi berjalan, serta penulisan **BAB IV** pada dokumen `.docx`.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
@@ -39,15 +40,15 @@
 - [x] **Pengingat Wajib:** Ingatkan user untuk menginstal/menambahkan skill (Laravel, UI/Bootstrap, Testing) sebelum masuk Phase 2
 - [x] **Approval User untuk Phase 1** → Commit → *Ganti ke New Conversation untuk Phase 2*
 
-### Phase 2: Implementasi Website (Laravel + MySQL) & Automated Testing *(New Conversation)*
-- [ ] Setup project Laravel + Bootstrap + MySQL di `app/`
-- [ ] Implementasi migrasi database & seeder sesuai ERD (`users`, `suppliers`, `kriterias`, `sub_kriterias`, `penilaians`, `hasil_topsis`)
-- [ ] Implementasi fitur & **automated test** per modul:
-  - [ ] Autentikasi (Login/Logout) + Test
-  - [ ] CRUD Supplier, Kriteria, Sub-Kriteria, & Bobot (skala 1–5 + normalisasi) + Test
-  - [ ] Input Penilaian & Perhitungan TOPSIS (uji akurasi rumus terhadap hitung manual) + Test
-  - [ ] Riwayat Penilaian & Cetak Laporan PDF + Test
-- [ ] **Approval User untuk Phase 2** → Commit → *Ganti ke New Conversation untuk Phase 3*
+### Phase 2: Implementasi Website (Laravel + MySQL) & Automated Testing *(Selesai — Approved)*
+- [x] Setup project Laravel + Bootstrap + MySQL di `app/`
+- [x] Implementasi migrasi database & seeder sesuai ERD (`users`, `suppliers`, `jenis_ikans`, `supplier_ikan`, `kriterias`, `sub_kriterias`, `penilaians`, `hasil_topsis`)
+- [x] Implementasi fitur & **automated test** per modul:
+  - [x] Autentikasi (Login/Logout/Ganti Password) + Test
+  - [x] CRUD Supplier, Kriteria, Sub-Kriteria, & Bobot (skala 1–5 + normalisasi) + Test
+  - [x] Input Penilaian & Perhitungan TOPSIS (uji akurasi rumus terhadap hitung manual) + Test
+  - [x] Riwayat Penilaian & Cetak Laporan PDF + Test
+- [x] **Approval User untuk Phase 2** → Commit → *Ganti ke New Conversation untuk Phase 3*
 
 ### Phase 3: Pengujian Sistem (Black Box & White Box) & Penulisan BAB IV *(New Conversation)*
 - [ ] Eksekusi & dokumentasi Black Box Testing seluruh fungsionalitas

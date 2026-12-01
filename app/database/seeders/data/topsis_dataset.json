@@ -1,0 +1,1932 @@
+{
+  "period": "November 2026",
+  "sample_fish_type": "Salem",
+  "fish_types": [
+    {
+      "code": "IK01",
+      "name": "Cakalang"
+    },
+    {
+      "code": "IK02",
+      "name": "Maesang"
+    },
+    {
+      "code": "IK03",
+      "name": "Layang"
+    },
+    {
+      "code": "IK04",
+      "name": "Bandeng"
+    },
+    {
+      "code": "IK05",
+      "name": "Salem"
+    },
+    {
+      "code": "IK06",
+      "name": "Kembung Banjar"
+    },
+    {
+      "code": "IK07",
+      "name": "Deho"
+    },
+    {
+      "code": "IK08",
+      "name": "Cucut"
+    }
+  ],
+  "criteria": [
+    {
+      "code": "C1",
+      "name": "Kualitas dan kesegaran ikan",
+      "type": "benefit",
+      "likert": 5,
+      "weight": 0.25
+    },
+    {
+      "code": "C2",
+      "name": "Harga ikan per kilogram",
+      "type": "cost",
+      "likert": 4,
+      "weight": 0.2
+    },
+    {
+      "code": "C3",
+      "name": "Ketepatan waktu pengiriman",
+      "type": "benefit",
+      "likert": 4,
+      "weight": 0.2
+    },
+    {
+      "code": "C4",
+      "name": "Ketersediaan stok ikan",
+      "type": "benefit",
+      "likert": 4,
+      "weight": 0.2
+    },
+    {
+      "code": "C5",
+      "name": "Responsivitas dan kemudahan komunikasi",
+      "type": "benefit",
+      "likert": 3,
+      "weight": 0.15
+    }
+  ],
+  "sub_criteria": {
+    "C1": [
+      {
+        "score": 5,
+        "description": "Sangat Baik (Ikan beku sempurna, daging kenyal saat thawing, mata cerah, insang merah, bebas bau)"
+      },
+      {
+        "score": 4,
+        "description": "Baik (Ikan beku baik, tekstur cukup kenyal, kondisi fisik segar, bau normal)"
+      },
+      {
+        "score": 3,
+        "description": "Cukup (Ikan cukup segar, sedikit pelunakan tekstur saat thawing namun masih layak olah)"
+      },
+      {
+        "score": 2,
+        "description": "Kurang (Kesegaran menurun, daging mulai lembek saat thawing, berisiko hancur saat direbus)"
+      },
+      {
+        "score": 1,
+        "description": "Sangat Kurang (Ikan tidak segar, daging lembek/rusak, bau menyengat)"
+      }
+    ],
+    "C2": [
+      {
+        "score": 1,
+        "description": "Sangat Murah (>10% di bawah rata-rata harga pasar Muara Baru untuk jenis ikan terkait)"
+      },
+      {
+        "score": 2,
+        "description": "Murah (5% - 10% di bawah rata-rata harga pasar Muara Baru untuk jenis ikan terkait)"
+      },
+      {
+        "score": 3,
+        "description": "Normal (Sesuai / setara rata-rata harga pasar Muara Baru untuk jenis ikan terkait)"
+      },
+      {
+        "score": 4,
+        "description": "Mahal (5% - 10% di atas rata-rata harga pasar Muara Baru untuk jenis ikan terkait)"
+      },
+      {
+        "score": 5,
+        "description": "Sangat Mahal (>10% di atas rata-rata harga pasar Muara Baru untuk jenis ikan terkait)"
+      }
+    ],
+    "C3": [
+      {
+        "score": 5,
+        "description": "Sangat Tepat Waktu (Selalu tiba sesuai jadwal atau lebih awal, 0 keterlambatan)"
+      },
+      {
+        "score": 4,
+        "description": "Tepat Waktu (Umumnya tepat waktu, toleransi keterlambatan sangat jarang <30 menit)"
+      },
+      {
+        "score": 3,
+        "description": "Cukup Tepat (Sesekali terlambat 30-60 menit namun masih dalam hari yang sama)"
+      },
+      {
+        "score": 2,
+        "description": "Kurang Tepat (Sering terlambat >1 jam sehingga mengganggu jadwal produksi)"
+      },
+      {
+        "score": 1,
+        "description": "Tidak Tepat Waktu (Sangat sering terlambat atau mundur ke hari berikutnya)"
+      }
+    ],
+    "C4": [
+      {
+        "score": 5,
+        "description": "Sangat Lengkap (Stok jenis ikan terkait selalu tersedia dan mampu penuhi kebutuhan harian)"
+      },
+      {
+        "score": 4,
+        "description": "Lengkap (Stok umumnya tersedia dengan volume memadai)"
+      },
+      {
+        "score": 3,
+        "description": "Cukup Tersedia (Stok tersedia namun sesekali terbatas)"
+      },
+      {
+        "score": 2,
+        "description": "Kurang Tersedia (Stok terbatas, sering kekurangan volume)"
+      },
+      {
+        "score": 1,
+        "description": "Sangat Terbatas (Stok tidak menentu dan sering kosong)"
+      }
+    ],
+    "C5": [
+      {
+        "score": 5,
+        "description": "Sangat Responsif (Respon cepat <15 menit, komunikatif, mudah dihubungi kapan saja)"
+      },
+      {
+        "score": 4,
+        "description": "Responsif (Respon baik 15-30 menit, kooperatif dalam koordinasi pengiriman)"
+      },
+      {
+        "score": 3,
+        "description": "Cukup Responsif (Respon standar 30-60 menit, komunikasi cukup jelas)"
+      },
+      {
+        "score": 2,
+        "description": "Kurang Responsif (Respon lambat >1 jam, sering perlu dihubungi berulang kali)"
+      },
+      {
+        "score": 1,
+        "description": "Tidak Responsif (Sulit dihubungi dan tidak kooperatif)"
+      }
+    ]
+  },
+  "all_suppliers": [
+    {
+      "code": "S01",
+      "name": "PT Sepakat Tjipta Hasil Cemerlang",
+      "phone": "+62 859-2063-6950",
+      "address": "Jl. Muara Baru Ujung Blok A No. 12, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ],
+      "sample_salem_scores": [
+        5,
+        2,
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "code": "S02",
+      "name": "PT Mitra Usaha Bahari",
+      "phone": "+62 822-2707-3199",
+      "address": "Jl. Muara Baru Raya Blok B No. 04, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho",
+        "Cucut"
+      ],
+      "sample_salem_scores": [
+        4,
+        3,
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "code": "S03",
+      "name": "PT Indo Laut Mas",
+      "phone": "+62 812-6441-9002",
+      "address": "Jl. Muara Baru Ujung Blok C No. 18, Jakarta Utara",
+      "fish_types": [
+        "Layang",
+        "Salem",
+        "Kembung Banjar",
+        "Cucut"
+      ],
+      "sample_salem_scores": [
+        4,
+        2,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "code": "S04",
+      "name": "PT AH (Andrian Halim)",
+      "phone": "+62 882-1009-3979",
+      "address": "Jl. Tuna Raya Muara Baru No. 07, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Deho",
+        "Cucut"
+      ],
+      "sample_salem_scores": null
+    },
+    {
+      "code": "S05",
+      "name": "CV Citra Nusantara",
+      "phone": "+62 877-7011-6007",
+      "address": "Jl. Cakalang Muara Baru Blok D No. 09, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar"
+      ],
+      "sample_salem_scores": [
+        3,
+        2,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "S06",
+      "name": "PT Gizindo Bahari Gemilang",
+      "phone": "+62 878-6500-0304",
+      "address": "Jl. Muara Baru Ujung Blok E No. 21, Jakarta Utara",
+      "fish_types": [
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar"
+      ],
+      "sample_salem_scores": [
+        5,
+        4,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "code": "S07",
+      "name": "Gudang 47 Ahin",
+      "phone": "+62 878-9128-7712",
+      "address": "Jl. Dermaga Barat Muara Baru No. 15, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Salem",
+        "Deho"
+      ],
+      "sample_salem_scores": [
+        4,
+        3,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "code": "S08",
+      "name": "PT Mitra Mina Segara",
+      "phone": "+62 859-4744-8192",
+      "address": "Jl. Muara Baru Raya Blok F No. 02, Jakarta Utara",
+      "fish_types": [
+        "Bandeng",
+        "Kembung Banjar",
+        "Cucut"
+      ],
+      "sample_salem_scores": null
+    },
+    {
+      "code": "S09",
+      "name": "CV UD Dua Putra",
+      "phone": "087797318093",
+      "address": "Jl. Tongkol Muara Baru Blok G No. 11, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Salem",
+        "Deho",
+        "Cucut"
+      ],
+      "sample_salem_scores": [
+        3,
+        1,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "code": "S10",
+      "name": "PT Cenhong Fisherindo",
+      "phone": "+62 813-9598-3382",
+      "address": "Jl. Muara Baru Ujung Blok H No. 06, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar"
+      ],
+      "sample_salem_scores": [
+        4,
+        2,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "code": "S11",
+      "name": "PT Chelsea Jaya Samudra",
+      "phone": "+62 812-1025-3517",
+      "address": "Jl. Muara Baru Raya Blok A No. 25, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ],
+      "sample_salem_scores": [
+        5,
+        3,
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "code": "S12",
+      "name": "PT Lin",
+      "phone": "+62 813-7030-3222",
+      "address": "Jl. Cakalang Muara Baru Blok B No. 14, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Deho"
+      ],
+      "sample_salem_scores": null
+    },
+    {
+      "code": "S13",
+      "name": "PT Camar Laut",
+      "phone": "+62 818-0850-4198",
+      "address": "Jl. Dermaga Timur Muara Baru No. 03, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Cucut"
+      ],
+      "sample_salem_scores": [
+        4,
+        4,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "code": "S14",
+      "name": "PT SAB",
+      "phone": "+62 896-5307-6959",
+      "address": "Jl. Muara Baru Ujung Blok J No. 19, Jakarta Utara",
+      "fish_types": [
+        "Layang",
+        "Salem",
+        "Kembung Banjar"
+      ],
+      "sample_salem_scores": [
+        2,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "code": "S15",
+      "name": "PT Dayara Laut Sejahtera",
+      "phone": "+62 811-8778-180",
+      "address": "Jl. Tuna Raya Muara Baru No. 22, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Cucut"
+      ],
+      "sample_salem_scores": null
+    },
+    {
+      "code": "S16",
+      "name": "Gudang Haji Herman",
+      "phone": "+62 857-1038-9855",
+      "address": "Jl. Muara Baru Raya Blok K No. 08, Jakarta Utara",
+      "fish_types": [
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Deho"
+      ],
+      "sample_salem_scores": [
+        4,
+        2,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "code": "S17",
+      "name": "Gudang ATS",
+      "phone": "+62 812-9301-1099",
+      "address": "Jl. Tongkol Muara Baru Blok C No. 30, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho",
+        "Cucut"
+      ],
+      "sample_salem_scores": [
+        5,
+        1,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "code": "S18",
+      "name": "Gudang Crist Bas 1",
+      "phone": "+62 821-2248-9999",
+      "address": "Jl. Muara Baru Ujung Blok L No. 05, Jakarta Utara",
+      "fish_types": [
+        "Bandeng",
+        "Kembung Banjar",
+        "Deho"
+      ],
+      "sample_salem_scores": null
+    },
+    {
+      "code": "S19",
+      "name": "Gudang MLJ",
+      "phone": "+62 821-1334-840",
+      "address": "Jl. Dermaga Barat Muara Baru No. 19, Jakarta Utara",
+      "fish_types": [
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ],
+      "sample_salem_scores": [
+        3,
+        3,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "code": "S20",
+      "name": "PT Komira (Dwi Satya Sejahtera)",
+      "phone": "+62 822-5760-6391",
+      "address": "Jl. Muara Baru Raya Blok M No. 17, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Cucut"
+      ],
+      "sample_salem_scores": null
+    }
+  ],
+  "salem_calculation": {
+    "divisors": [
+      15.066519173319364,
+      9.539392014169456,
+      14.212670403551895,
+      15.0,
+      14.52583904633395
+    ],
+    "a_plus": [
+      0.0829654139499965,
+      0.020965696734438367,
+      0.0703597544730292,
+      0.06666666666666667,
+      0.051632129311613574
+    ],
+    "a_minus": [
+      0.0331861655799986,
+      0.08386278693775347,
+      0.028143901789211674,
+      0.04000000000000001,
+      0.020652851724645427
+    ],
+    "alternatives": [
+      {
+        "code": "S01",
+        "name": "PT Sepakat Tjipta Hasil Cemerlang",
+        "scores": [
+          5,
+          2,
+          5,
+          4,
+          4
+        ],
+        "r": [
+          0.331861655799986,
+          0.20965696734438366,
+          0.35179877236514595,
+          0.26666666666666666,
+          0.2753713563286057
+        ],
+        "y": [
+          0.0829654139499965,
+          0.04193139346887673,
+          0.0703597544730292,
+          0.05333333333333334,
+          0.041305703449290854
+        ],
+        "d_plus": 0.026906751725696374,
+        "d_minus": 0.0813800442767356,
+        "v": 0.7515232445782948,
+        "rank": 2
+      },
+      {
+        "code": "S02",
+        "name": "PT Mitra Usaha Bahari",
+        "scores": [
+          4,
+          3,
+          4,
+          5,
+          4
+        ],
+        "r": [
+          0.2654893246399888,
+          0.3144854510165755,
+          0.2814390178921167,
+          0.3333333333333333,
+          0.2753713563286057
+        ],
+        "y": [
+          0.0663723311599972,
+          0.0628970902033151,
+          0.05628780357842335,
+          0.06666666666666667,
+          0.041305703449290854
+        ],
+        "d_plus": 0.048355217172377334,
+        "d_minus": 0.058911905663079814,
+        "v": 0.549207474814515,
+        "rank": 8
+      },
+      {
+        "code": "S03",
+        "name": "PT Indo Laut Mas",
+        "scores": [
+          4,
+          2,
+          3,
+          4,
+          3
+        ],
+        "r": [
+          0.2654893246399888,
+          0.20965696734438366,
+          0.21107926341908756,
+          0.26666666666666666,
+          0.20652851724645427
+        ],
+        "y": [
+          0.0663723311599972,
+          0.04193139346887673,
+          0.042215852683817515,
+          0.05333333333333334,
+          0.03097927758696814
+        ],
+        "d_plus": 0.04594875521812283,
+        "d_minus": 0.05780999909179091,
+        "v": 0.5571577981663123,
+        "rank": 7
+      },
+      {
+        "code": "S05",
+        "name": "CV Citra Nusantara",
+        "scores": [
+          3,
+          2,
+          4,
+          3,
+          4
+        ],
+        "r": [
+          0.1991169934799916,
+          0.20965696734438366,
+          0.2814390178921167,
+          0.2,
+          0.2753713563286057
+        ],
+        "y": [
+          0.0497792483699979,
+          0.04193139346887673,
+          0.05628780357842335,
+          0.04000000000000001,
+          0.041305703449290854
+        ],
+        "d_plus": 0.05056330694925797,
+        "d_minus": 0.05702799003119881,
+        "v": 0.5300427788462998,
+        "rank": 10
+      },
+      {
+        "code": "S06",
+        "name": "PT Gizindo Bahari Gemilang",
+        "scores": [
+          5,
+          4,
+          4,
+          3,
+          5
+        ],
+        "r": [
+          0.331861655799986,
+          0.4193139346887673,
+          0.2814390178921167,
+          0.2,
+          0.34421419541075715
+        ],
+        "y": [
+          0.0829654139499965,
+          0.08386278693775347,
+          0.05628780357842335,
+          0.04000000000000001,
+          0.051632129311613574
+        ],
+        "d_plus": 0.06975080550886323,
+        "d_minus": 0.06503666977954173,
+        "v": 0.48251270854641853,
+        "rank": 11
+      },
+      {
+        "code": "S07",
+        "name": "Gudang 47 Ahin",
+        "scores": [
+          4,
+          3,
+          5,
+          4,
+          3
+        ],
+        "r": [
+          0.2654893246399888,
+          0.3144854510165755,
+          0.35179877236514595,
+          0.26666666666666666,
+          0.20652851724645427
+        ],
+        "y": [
+          0.0663723311599972,
+          0.0628970902033151,
+          0.0703597544730292,
+          0.05333333333333334,
+          0.03097927758696814
+        ],
+        "d_plus": 0.05136039541179076,
+        "d_minus": 0.0600622434825168,
+        "v": 0.5390488331504173,
+        "rank": 9
+      },
+      {
+        "code": "S09",
+        "name": "CV UD Dua Putra",
+        "scores": [
+          3,
+          1,
+          3,
+          4,
+          3
+        ],
+        "r": [
+          0.1991169934799916,
+          0.10482848367219183,
+          0.21107926341908756,
+          0.26666666666666666,
+          0.20652851724645427
+        ],
+        "y": [
+          0.0497792483699979,
+          0.020965696734438367,
+          0.042215852683817515,
+          0.05333333333333334,
+          0.03097927758696814
+        ],
+        "d_plus": 0.04997718335362492,
+        "d_minus": 0.0686571700798085,
+        "v": 0.5787292474125761,
+        "rank": 6
+      },
+      {
+        "code": "S10",
+        "name": "PT Cenhong Fisherindo",
+        "scores": [
+          4,
+          2,
+          4,
+          3,
+          5
+        ],
+        "r": [
+          0.2654893246399888,
+          0.20965696734438366,
+          0.2814390178921167,
+          0.2,
+          0.34421419541075715
+        ],
+        "y": [
+          0.0663723311599972,
+          0.04193139346887673,
+          0.05628780357842335,
+          0.04000000000000001,
+          0.051632129311613574
+        ],
+        "d_plus": 0.040299153206085105,
+        "d_minus": 0.06790698190816656,
+        "v": 0.627570533190799,
+        "rank": 4
+      },
+      {
+        "code": "S11",
+        "name": "PT Chelsea Jaya Samudra",
+        "scores": [
+          5,
+          3,
+          4,
+          5,
+          4
+        ],
+        "r": [
+          0.331861655799986,
+          0.3144854510165755,
+          0.2814390178921167,
+          0.3333333333333333,
+          0.2753713563286057
+        ],
+        "y": [
+          0.0829654139499965,
+          0.0628970902033151,
+          0.05628780357842335,
+          0.06666666666666667,
+          0.041305703449290854
+        ],
+        "d_plus": 0.0454191218685699,
+        "d_minus": 0.06962229966924728,
+        "v": 0.6051933185331909,
+        "rank": 5
+      },
+      {
+        "code": "S13",
+        "name": "PT Camar Laut",
+        "scores": [
+          4,
+          4,
+          3,
+          5,
+          4
+        ],
+        "r": [
+          0.2654893246399888,
+          0.4193139346887673,
+          0.21107926341908756,
+          0.3333333333333333,
+          0.2753713563286057
+        ],
+        "y": [
+          0.0663723311599972,
+          0.08386278693775347,
+          0.042215852683817515,
+          0.06666666666666667,
+          0.041305703449290854
+        ],
+        "d_plus": 0.07162463704292377,
+        "d_minus": 0.049365907095429554,
+        "v": 0.40801458863578116,
+        "rank": 13
+      },
+      {
+        "code": "S14",
+        "name": "PT SAB",
+        "scores": [
+          2,
+          1,
+          3,
+          3,
+          2
+        ],
+        "r": [
+          0.1327446623199944,
+          0.10482848367219183,
+          0.21107926341908756,
+          0.2,
+          0.13768567816430285
+        ],
+        "y": [
+          0.0331861655799986,
+          0.020965696734438367,
+          0.042215852683817515,
+          0.04000000000000001,
+          0.020652851724645427
+        ],
+        "d_plus": 0.07029139013509599,
+        "d_minus": 0.06445202679531618,
+        "v": 0.4783315449733788,
+        "rank": 12
+      },
+      {
+        "code": "S16",
+        "name": "Gudang Haji Herman",
+        "scores": [
+          4,
+          2,
+          4,
+          4,
+          4
+        ],
+        "r": [
+          0.2654893246399888,
+          0.20965696734438366,
+          0.2814390178921167,
+          0.26666666666666666,
+          0.2753713563286057
+        ],
+        "y": [
+          0.0663723311599972,
+          0.04193139346887673,
+          0.05628780357842335,
+          0.05333333333333334,
+          0.041305703449290854
+        ],
+        "d_plus": 0.0346023624465763,
+        "d_minus": 0.06523772385823713,
+        "v": 0.6534221500877442,
+        "rank": 3
+      },
+      {
+        "code": "S17",
+        "name": "Gudang ATS",
+        "scores": [
+          5,
+          1,
+          4,
+          5,
+          5
+        ],
+        "r": [
+          0.331861655799986,
+          0.10482848367219183,
+          0.2814390178921167,
+          0.3333333333333333,
+          0.34421419541075715
+        ],
+        "y": [
+          0.0829654139499965,
+          0.020965696734438367,
+          0.05628780357842335,
+          0.06666666666666667,
+          0.051632129311613574
+        ],
+        "d_plus": 0.014071950894605847,
+        "d_minus": 0.09432350440461924,
+        "v": 0.8701795120859975,
+        "rank": 1
+      },
+      {
+        "code": "S19",
+        "name": "Gudang MLJ",
+        "scores": [
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "r": [
+          0.1991169934799916,
+          0.3144854510165755,
+          0.14071950894605836,
+          0.2,
+          0.20652851724645427
+        ],
+        "y": [
+          0.0497792483699979,
+          0.0628970902033151,
+          0.028143901789211674,
+          0.04000000000000001,
+          0.03097927758696814
+        ],
+        "d_plus": 0.07602231881124073,
+        "d_minus": 0.02866227323724093,
+        "v": 0.2737964840515099,
+        "rank": 14
+      }
+    ],
+    "ranking": [
+      {
+        "rank": 1,
+        "code": "S17",
+        "name": "Gudang ATS",
+        "v": 0.8701795120859975
+      },
+      {
+        "rank": 2,
+        "code": "S01",
+        "name": "PT Sepakat Tjipta Hasil Cemerlang",
+        "v": 0.7515232445782948
+      },
+      {
+        "rank": 3,
+        "code": "S16",
+        "name": "Gudang Haji Herman",
+        "v": 0.6534221500877442
+      },
+      {
+        "rank": 4,
+        "code": "S10",
+        "name": "PT Cenhong Fisherindo",
+        "v": 0.627570533190799
+      },
+      {
+        "rank": 5,
+        "code": "S11",
+        "name": "PT Chelsea Jaya Samudra",
+        "v": 0.6051933185331909
+      },
+      {
+        "rank": 6,
+        "code": "S09",
+        "name": "CV UD Dua Putra",
+        "v": 0.5787292474125761
+      },
+      {
+        "rank": 7,
+        "code": "S03",
+        "name": "PT Indo Laut Mas",
+        "v": 0.5571577981663123
+      },
+      {
+        "rank": 8,
+        "code": "S02",
+        "name": "PT Mitra Usaha Bahari",
+        "v": 0.549207474814515
+      },
+      {
+        "rank": 9,
+        "code": "S07",
+        "name": "Gudang 47 Ahin",
+        "v": 0.5390488331504173
+      },
+      {
+        "rank": 10,
+        "code": "S05",
+        "name": "CV Citra Nusantara",
+        "v": 0.5300427788462998
+      },
+      {
+        "rank": 11,
+        "code": "S06",
+        "name": "PT Gizindo Bahari Gemilang",
+        "v": 0.48251270854641853
+      },
+      {
+        "rank": 12,
+        "code": "S14",
+        "name": "PT SAB",
+        "v": 0.4783315449733788
+      },
+      {
+        "rank": 13,
+        "code": "S13",
+        "name": "PT Camar Laut",
+        "v": 0.40801458863578116
+      },
+      {
+        "rank": 14,
+        "code": "S19",
+        "name": "Gudang MLJ",
+        "v": 0.2737964840515099
+      }
+    ]
+  },
+  "suppliers": [
+    {
+      "code": "S01",
+      "name": "PT Sepakat Tjipta Hasil Cemerlang",
+      "phone": "+62 859-2063-6950",
+      "address": "Jl. Muara Baru Ujung Blok A No. 12, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Deho",
+        "Cucut"
+      ]
+    },
+    {
+      "code": "S02",
+      "name": "PT Mitra Usaha Bahari",
+      "phone": "+62 822-2707-3199",
+      "address": "Jl. Muara Baru Raya Blok B No. 04, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho",
+        "Cucut"
+      ]
+    },
+    {
+      "code": "S03",
+      "name": "PT Indo Laut Mas",
+      "phone": "+62 812-6441-9002",
+      "address": "Jl. Muara Baru Ujung Blok C No. 18, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho",
+        "Cucut"
+      ]
+    },
+    {
+      "code": "S04",
+      "name": "PT AH (Andrian Halim)",
+      "phone": "+62 882-1009-3979",
+      "address": "Jl. Tuna Raya Muara Baru No. 07, Jakarta Utara",
+      "fish_types": [
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S05",
+      "name": "CV Citra Nusantara",
+      "phone": "+62 877-7011-6007",
+      "address": "Jl. Cakalang Muara Baru Blok D No. 09, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S06",
+      "name": "PT Gizindo Bahari Gemilang",
+      "phone": "+62 878-6500-0304",
+      "address": "Jl. Muara Baru Ujung Blok E No. 21, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S07",
+      "name": "Gudang 47 Ahin",
+      "phone": "+62 878-9128-7712",
+      "address": "Jl. Dermaga Barat Muara Baru No. 15, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S08",
+      "name": "PT Mitra Mina Segara",
+      "phone": "+62 859-4744-8192",
+      "address": "Jl. Muara Baru Raya Blok F No. 02, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Salem",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S09",
+      "name": "CV UD Dua Putra",
+      "phone": "087797318093",
+      "address": "Jl. Tongkol Muara Baru Blok G No. 11, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S10",
+      "name": "PT Cenhong Fisherindo",
+      "phone": "+62 813-9598-3382",
+      "address": "Jl. Muara Baru Ujung Blok H No. 06, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S11",
+      "name": "PT Chelsea Jaya Samudra",
+      "phone": "+62 812-1025-3517",
+      "address": "Jl. Muara Baru Raya Blok A No. 25, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Layang",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S12",
+      "name": "PT Lin",
+      "phone": "+62 813-7030-3222",
+      "address": "Jl. Cakalang Muara Baru Blok B No. 14, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S13",
+      "name": "PT Camar Laut",
+      "phone": "+62 818-0850-4198",
+      "address": "Jl. Dermaga Timur Muara Baru No. 03, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Deho",
+        "Cucut"
+      ]
+    },
+    {
+      "code": "S14",
+      "name": "PT SAB",
+      "phone": "+62 896-5307-6959",
+      "address": "Jl. Muara Baru Ujung Blok J No. 19, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Salem",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S15",
+      "name": "PT Dayara Laut Sejahtera",
+      "phone": "+62 811-8778-180",
+      "address": "Jl. Tuna Raya Muara Baru No. 22, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S16",
+      "name": "Gudang Haji Herman",
+      "phone": "+62 857-1038-9855",
+      "address": "Jl. Muara Baru Raya Blok K No. 08, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho",
+        "Cucut"
+      ]
+    },
+    {
+      "code": "S17",
+      "name": "Gudang ATS",
+      "phone": "+62 812-9301-1099",
+      "address": "Jl. Tongkol Muara Baru Blok C No. 30, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S18",
+      "name": "Gudang Crist Bas 1",
+      "phone": "+62 821-2248-9999",
+      "address": "Jl. Muara Baru Ujung Blok L No. 05, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Salem"
+      ]
+    },
+    {
+      "code": "S19",
+      "name": "Gudang MLJ",
+      "phone": "+62 821-1334-840",
+      "address": "Jl. Dermaga Barat Muara Baru No. 19, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S20",
+      "name": "PT Komira (Dwi Satya Sejahtera)",
+      "phone": "+62 822-5760-6391",
+      "address": "Jl. Muara Baru Raya Blok M No. 17, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S21",
+      "name": "Gudang NFE",
+      "phone": "082349660629",
+      "address": "Jl. Muara Baru Ujung Blok N No. 10, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S22",
+      "name": "PT WT",
+      "phone": "085697666896",
+      "address": "Jl. Cakalang Muara Baru Blok E No. 08, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Deho",
+        "Cucut"
+      ]
+    },
+    {
+      "code": "S23",
+      "name": "PT 99",
+      "phone": "081280601683",
+      "address": "Jl. Dermaga Timur Muara Baru No. 14, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Salem",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S24",
+      "name": "Gudang Bos Erwin",
+      "phone": "+62 813-8069-6177",
+      "address": "Jl. Tongkol Muara Baru Blok H No. 21, Jakarta Utara",
+      "fish_types": [
+        "Maesang",
+        "Layang",
+        "Bandeng",
+        "Kembung Banjar",
+        "Deho"
+      ]
+    },
+    {
+      "code": "S25",
+      "name": "Gudang Malalugis",
+      "phone": "+62 821-2437-6342",
+      "address": "Jl. Tuna Raya Muara Baru No. 29, Jakarta Utara",
+      "fish_types": [
+        "Cakalang",
+        "Maesang",
+        "Layang",
+        "Deho"
+      ]
+    }
+  ],
+  "sample_calculations": {
+    "fish_type": "Salem",
+    "eligible_supplier_count": 15,
+    "divisors": {
+      "C1": 15.362291495737216,
+      "C2": 9.746794344808963,
+      "C3": 14.7648230602334,
+      "C4": 15.297058540778355,
+      "C5": 14.7648230602334
+    },
+    "sum_squares": {
+      "C1": 236,
+      "C2": 95,
+      "C3": 218,
+      "C4": 234,
+      "C5": 218
+    },
+    "ideal_positive": {
+      "C1": 0.08136806936301492,
+      "C2": 0.020519567041703084,
+      "C3": 0.06772854614785964,
+      "C4": 0.06537204504606135,
+      "C5": 0.050796409610894724
+    },
+    "ideal_negative": {
+      "C1": 0.03254722774520597,
+      "C2": 0.08207826816681234,
+      "C3": 0.027091418459143857,
+      "C4": 0.03922322702763681,
+      "C5": 0.02031856384435789
+    },
+    "alternatives": [
+      {
+        "code": "S02",
+        "name": "PT Mitra Usaha Bahari",
+        "scores": [
+          4,
+          3,
+          4,
+          5,
+          4
+        ],
+        "r": [
+          0.26037782196164777,
+          0.30779350562554625,
+          0.27091418459143857,
+          0.3268602252303067,
+          0.27091418459143857
+        ],
+        "y": [
+          0.06509445549041194,
+          0.06155870112510925,
+          0.054182836918287715,
+          0.06537204504606135,
+          0.04063712768871578
+        ],
+        "d_plus": 0.04728359422142935,
+        "d_minus": 0.057540632079111066,
+        "v": 0.5489249394900081
+      },
+      {
+        "code": "S03",
+        "name": "PT Indo Laut Mas",
+        "scores": [
+          4,
+          2,
+          3,
+          4,
+          3
+        ],
+        "r": [
+          0.26037782196164777,
+          0.20519567041703082,
+          0.2031856384435789,
+          0.26148818018424536,
+          0.2031856384435789
+        ],
+        "y": [
+          0.06509445549041194,
+          0.04103913408340617,
+          0.04063712768871578,
+          0.052297636036849074,
+          0.030477845766536834
+        ],
+        "d_plus": 0.044761728092416,
+        "d_minus": 0.05657888279968674,
+        "v": 0.5583041418600311
+      },
+      {
+        "code": "S04",
+        "name": "PT AH (Andrian Halim)",
+        "scores": [
+          5,
+          1,
+          4,
+          5,
+          5
+        ],
+        "r": [
+          0.3254722774520597,
+          0.10259783520851541,
+          0.27091418459143857,
+          0.3268602252303067,
+          0.3386427307392982
+        ],
+        "y": [
+          0.08136806936301492,
+          0.020519567041703084,
+          0.054182836918287715,
+          0.06537204504606135,
+          0.050796409610894724
+        ],
+        "d_plus": 0.013545709229571927,
+        "d_minus": 0.09230142458781254,
+        "v": 0.8720257342731451
+      },
+      {
+        "code": "S05",
+        "name": "CV Citra Nusantara",
+        "scores": [
+          3,
+          2,
+          4,
+          3,
+          4
+        ],
+        "r": [
+          0.19528336647123581,
+          0.20519567041703082,
+          0.27091418459143857,
+          0.19611613513818402,
+          0.27091418459143857
+        ],
+        "y": [
+          0.048820841617808954,
+          0.04103913408340617,
+          0.054182836918287715,
+          0.03922322702763681,
+          0.04063712768871578
+        ],
+        "d_plus": 0.04950588446785249,
+        "d_minus": 0.05564018355124338,
+        "v": 0.5291703684168048
+      },
+      {
+        "code": "S06",
+        "name": "PT Gizindo Bahari Gemilang",
+        "scores": [
+          5,
+          4,
+          4,
+          3,
+          5
+        ],
+        "r": [
+          0.3254722774520597,
+          0.41039134083406165,
+          0.27091418459143857,
+          0.19611613513818402,
+          0.3386427307392982
+        ],
+        "y": [
+          0.08136806936301492,
+          0.08207826816681234,
+          0.054182836918287715,
+          0.03922322702763681,
+          0.050796409610894724
+        ],
+        "d_plus": 0.06824016857030264,
+        "d_minus": 0.06361068002284236,
+        "v": 0.48244422164568085
+      },
+      {
+        "code": "S08",
+        "name": "PT Mitra Mina Segara",
+        "scores": [
+          4,
+          2,
+          5,
+          4,
+          4
+        ],
+        "r": [
+          0.26037782196164777,
+          0.20519567041703082,
+          0.3386427307392982,
+          0.26148818018424536,
+          0.27091418459143857
+        ],
+        "y": [
+          0.06509445549041194,
+          0.04103913408340617,
+          0.06772854614785964,
+          0.052297636036849074,
+          0.04063712768871578
+        ],
+        "d_plus": 0.030984420604039165,
+        "d_minus": 0.07055985341991935,
+        "v": 0.6948678701791826
+      },
+      {
+        "code": "S11",
+        "name": "PT Chelsea Jaya Samudra",
+        "scores": [
+          5,
+          3,
+          4,
+          5,
+          4
+        ],
+        "r": [
+          0.3254722774520597,
+          0.30779350562554625,
+          0.27091418459143857,
+          0.3268602252303067,
+          0.27091418459143857
+        ],
+        "y": [
+          0.08136806936301492,
+          0.06155870112510925,
+          0.054182836918287715,
+          0.06537204504606135,
+          0.04063712768871578
+        ],
+        "d_plus": 0.04439490707302147,
+        "d_minus": 0.06808139894594196,
+        "v": 0.6052954738259584
+      },
+      {
+        "code": "S13",
+        "name": "PT Camar Laut",
+        "scores": [
+          4,
+          4,
+          3,
+          5,
+          4
+        ],
+        "r": [
+          0.26037782196164777,
+          0.41039134083406165,
+          0.2031856384435789,
+          0.3268602252303067,
+          0.27091418459143857
+        ],
+        "y": [
+          0.06509445549041194,
+          0.08207826816681234,
+          0.04063712768871578,
+          0.06537204504606135,
+          0.04063712768871578
+        ],
+        "d_plus": 0.06993897451341316,
+        "d_minus": 0.04836747866995288,
+        "v": 0.40883212511651373
+      },
+      {
+        "code": "S14",
+        "name": "PT SAB",
+        "scores": [
+          2,
+          1,
+          3,
+          3,
+          2
+        ],
+        "r": [
+          0.13018891098082389,
+          0.10259783520851541,
+          0.2031856384435789,
+          0.19611613513818402,
+          0.13545709229571928
+        ],
+        "y": [
+          0.03254722774520597,
+          0.020519567041703084,
+          0.04063712768871578,
+          0.03922322702763681,
+          0.02031856384435789
+        ],
+        "d_plus": 0.0687755719476699,
+        "d_minus": 0.06303142012316268,
+        "v": 0.47820998820221794
+      },
+      {
+        "code": "S16",
+        "name": "Gudang Haji Herman",
+        "scores": [
+          4,
+          2,
+          4,
+          4,
+          4
+        ],
+        "r": [
+          0.26037782196164777,
+          0.20519567041703082,
+          0.27091418459143857,
+          0.26148818018424536,
+          0.27091418459143857
+        ],
+        "y": [
+          0.06509445549041194,
+          0.04103913408340617,
+          0.054182836918287715,
+          0.052297636036849074,
+          0.04063712768871578
+        ],
+        "d_plus": 0.033815980818248,
+        "d_minus": 0.06372802932760399,
+        "v": 0.6533259113739031
+      },
+      {
+        "code": "S18",
+        "name": "Gudang Crist Bas 1",
+        "scores": [
+          3,
+          2,
+          3,
+          3,
+          3
+        ],
+        "r": [
+          0.19528336647123581,
+          0.20519567041703082,
+          0.2031856384435789,
+          0.19611613513818402,
+          0.2031856384435789
+        ],
+        "y": [
+          0.048820841617808954,
+          0.04103913408340617,
+          0.04063712768871578,
+          0.03922322702763681,
+          0.030477845766536834
+        ],
+        "d_plus": 0.05754063207911106,
+        "d_minus": 0.04728359422142936,
+        "v": 0.45107506050999197
+      },
+      {
+        "code": "S19",
+        "name": "Gudang MLJ",
+        "scores": [
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "r": [
+          0.19528336647123581,
+          0.30779350562554625,
+          0.13545709229571928,
+          0.19611613513818402,
+          0.2031856384435789
+        ],
+        "y": [
+          0.048820841617808954,
+          0.06155870112510925,
+          0.027091418459143857,
+          0.03922322702763681,
+          0.030477845766536834
+        ],
+        "d_plus": 0.07410474632208802,
+        "d_minus": 0.028090819661018007,
+        "v": 0.2748731746900028
+      },
+      {
+        "code": "S20",
+        "name": "PT Komira (Dwi Satya Sejahtera)",
+        "scores": [
+          5,
+          2,
+          5,
+          4,
+          4
+        ],
+        "r": [
+          0.3254722774520597,
+          0.20519567041703082,
+          0.3386427307392982,
+          0.26148818018424536,
+          0.27091418459143857
+        ],
+        "y": [
+          0.08136806936301492,
+          0.04103913408340617,
+          0.06772854614785964,
+          0.052297636036849074,
+          0.04063712768871578
+        ],
+        "d_plus": 0.02636671787867103,
+        "d_minus": 0.07939046200277075,
+        "v": 0.7506862616020091
+      },
+      {
+        "code": "S21",
+        "name": "Gudang NFE",
+        "scores": [
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "r": [
+          0.26037782196164777,
+          0.30779350562554625,
+          0.27091418459143857,
+          0.19611613513818402,
+          0.27091418459143857
+        ],
+        "y": [
+          0.06509445549041194,
+          0.06155870112510925,
+          0.054182836918287715,
+          0.03922322702763681,
+          0.04063712768871578
+        ],
+        "d_plus": 0.05403238812284232,
+        "d_minus": 0.05125586460399377,
+        "v": 0.4868146566832481
+      },
+      {
+        "code": "S23",
+        "name": "PT 99",
+        "scores": [
+          3,
+          1,
+          4,
+          4,
+          3
+        ],
+        "r": [
+          0.19528336647123581,
+          0.10259783520851541,
+          0.27091418459143857,
+          0.26148818018424536,
+          0.2031856384435789
+        ],
+        "y": [
+          0.048820841617808954,
+          0.020519567041703084,
+          0.054182836918287715,
+          0.052297636036849074,
+          0.030477845766536834
+        ],
+        "d_plus": 0.04273865323179749,
+        "d_minus": 0.07115054691938795,
+        "v": 0.6247348021141349
+      }
+    ],
+    "ranking": [
+      {
+        "rank": 1,
+        "code": "S04",
+        "name": "PT AH (Andrian Halim)",
+        "v": 0.8720257342731451
+      },
+      {
+        "rank": 2,
+        "code": "S20",
+        "name": "PT Komira (Dwi Satya Sejahtera)",
+        "v": 0.7506862616020091
+      },
+      {
+        "rank": 3,
+        "code": "S08",
+        "name": "PT Mitra Mina Segara",
+        "v": 0.6948678701791826
+      },
+      {
+        "rank": 4,
+        "code": "S16",
+        "name": "Gudang Haji Herman",
+        "v": 0.6533259113739031
+      },
+      {
+        "rank": 5,
+        "code": "S23",
+        "name": "PT 99",
+        "v": 0.6247348021141349
+      },
+      {
+        "rank": 6,
+        "code": "S11",
+        "name": "PT Chelsea Jaya Samudra",
+        "v": 0.6052954738259584
+      },
+      {
+        "rank": 7,
+        "code": "S03",
+        "name": "PT Indo Laut Mas",
+        "v": 0.5583041418600311
+      },
+      {
+        "rank": 8,
+        "code": "S02",
+        "name": "PT Mitra Usaha Bahari",
+        "v": 0.5489249394900081
+      },
+      {
+        "rank": 9,
+        "code": "S05",
+        "name": "CV Citra Nusantara",
+        "v": 0.5291703684168048
+      },
+      {
+        "rank": 10,
+        "code": "S21",
+        "name": "Gudang NFE",
+        "v": 0.4868146566832481
+      },
+      {
+        "rank": 11,
+        "code": "S06",
+        "name": "PT Gizindo Bahari Gemilang",
+        "v": 0.48244422164568085
+      },
+      {
+        "rank": 12,
+        "code": "S14",
+        "name": "PT SAB",
+        "v": 0.47820998820221794
+      },
+      {
+        "rank": 13,
+        "code": "S18",
+        "name": "Gudang Crist Bas 1",
+        "v": 0.45107506050999197
+      },
+      {
+        "rank": 14,
+        "code": "S13",
+        "name": "PT Camar Laut",
+        "v": 0.40883212511651373
+      },
+      {
+        "rank": 15,
+        "code": "S19",
+        "name": "Gudang MLJ",
+        "v": 0.2748731746900028
+      }
+    ]
+  }
+}
