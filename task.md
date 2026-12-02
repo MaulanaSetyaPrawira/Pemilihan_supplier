@@ -19,7 +19,7 @@
     - Penyederhanaan hak akses **Pemilik** (*read-only*: Dashboard, Hasil TOPSIS, Cetak Laporan PDF, Ganti Password) dan pemindahan kendali penuh operasional (Supplier, Kriteria & Bobot, Penilaian TOPSIS, Kelola Akun) ke **Admin** (`EnsureAdmin` middleware).
     - Pembaruan `php artisan test`: **21 tests / 326 assertions PASSED** (termasuk `UserManagementTest.php`).
     - Pembaruan diagram UML (`03_use_case`, `04c_act_kriteria`, `05c_seq_kriteria`, `05_sequence`) dan [black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md) (15 skenario Valid).
-    - Pembaruan [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx) *(menunggu file ditutup di Word untuk disimpan)*.
+    - Pembaruan [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx) (BAB III, BAB IV, Tabel Kebutuhan Fungsional, Tabel 4.6 Black Box 15 skenario, serta Gambar 3.6, 3.9, 3.14).
 - **Langkah Berikutnya:**
   - Review & **Approve Final Phase 4** dari user → Commit & push final ke GitHub.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
