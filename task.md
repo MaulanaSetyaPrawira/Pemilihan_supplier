@@ -6,15 +6,17 @@
 ---
 
 ## Status Saat Ini
-- **Phase Aktif:** `Phase 3 — Pengujian Sistem (Black Box & White Box) & Penulisan BAB IV` *(Siap dimulai di New Conversation)*
-- **Status Approval:** Phase 0, Phase 1, dan Phase 2 telah **Approved** dan di-push ke GitHub.
+- **Phase Aktif:** `Phase 4 — Finalisasi BAB V, Abstrak, & Persiapan Sidang` *(Sedang Dikerjakan)*
+- **Status Approval:** Phase 0, Phase 1, Phase 2, dan Phase 3 telah **Approved** dan di-push ke GitHub.
 - **Progres Terbaru (1 Des 2026):**
-  - **Phase 2 Selesai & Approved:** Setup Laravel 13 + DomPDF + MySQL (`spk_topsis_rumah_cue`) di `app/`, dengan aset Bootstrap 5, Phosphor Icons, SweetAlert2, dan Plus Jakarta Sans dibundel lokal di `app/public/vendor/`.
-  - Migrasi & Seeder lengkap: 2 akun (`pemilik@rumahcue.id`, `admin@rumahcue.id`), 8 jenis ikan, 25 supplier riil Muara Baru, 5 kriteria, 25 sub-kriteria, dan sampel penilaian Ikan Salem (15 supplier).
-  - Implementasi `TopsisService`, Form Request, Middleware role `pemilik`, 7 Controller, Blade views sesuai `DESIGN.md`, halaman error (`403`, `404`, `419`, `500`), cetak PDF, serta launcher [aplikasi.bat](file:///C:/Skripsi_maul/aplikasi.bat).
-  - Automated Testing (PHPUnit): **17 test / 301 assertions PASSED** (White Box `TopsisServiceTest` cocok dengan hitung manual `S04 = 0,8720` + Black Box `AuthTest`, `SupplierTest`, `KriteriaBobotTest`, `PenilaianDanLaporanTest`, `ExampleTest`).
+  - **Phase 3 Selesai (Menunggu Approval):**
+    - Eksekusi ulang seluruh PHPUnit test suite (`php artisan test --testdox`): **17 tests / 303 assertions PASSED** (3 Unit Test White Box + 13 Feature Test Black Box + 1 Example).
+    - Dokumentasi White Box Testing (analisis *Cyclomatic Complexity*, *Basis Path*, dan verifikasi tahap demi tahap TOPSIS sistem vs manual Ikan Salem 15 supplier) di [white_box_testing.md](file:///C:/Skripsi_maul/docs/white_box_testing.md).
+    - Dokumentasi Black Box Testing (13 skenario uji `BB-01` s.d. `BB-13` mencakup autentikasi, RBAC 403, CRUD supplier, bobot, penilaian TOPSIS, dan PDF) di [black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md).
+    - Pengambilan 7 *screenshot* aplikasi Laravel berjalan (`http://127.0.0.1:8000`) di `docs/screenshots/` (`01_login.png` s.d. `07_cetak_laporan_pdf.png`).
+    - Penulisan lengkap **BAB IV (Implementasi dan Pengujian)** beserta Tabel 4.1–4.6, Gambar 4.1–4.7, serta pembaruan Daftar Isi, Daftar Tabel, dan Daftar Gambar pada [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx).
 - **Langkah Berikutnya:**
-  - Buka **New Conversation** untuk **Phase 3**: dokumentasi Black Box & White Box Testing, pengambilan screenshot aplikasi berjalan, serta penulisan **BAB IV** pada dokumen `.docx`.
+  - Review & **Approve Phase 3** dari user → Commit & push ke GitHub → Buka **New Conversation** untuk **Phase 4 (Finalisasi BAB V, Abstrak, & Persiapan Sidang)**.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
@@ -50,14 +52,14 @@
   - [x] Riwayat Penilaian & Cetak Laporan PDF + Test
 - [x] **Approval User untuk Phase 2** → Commit → *Ganti ke New Conversation untuk Phase 3*
 
-### Phase 3: Pengujian Sistem (Black Box & White Box) & Penulisan BAB IV *(New Conversation)*
-- [ ] Eksekusi & dokumentasi Black Box Testing seluruh fungsionalitas
-- [ ] Eksekusi & dokumentasi White Box Testing (pencocokan tahap demi tahap TOPSIS sistem vs manual)
-- [ ] Ambil screenshot aplikasi berjalan
-- [ ] Tulis & update **BAB IV** pada dokumen `.docx`
-- [ ] **Approval User untuk Phase 3** → Commit → *Ganti ke New Conversation untuk Phase 4*
+### Phase 3: Pengujian Sistem (Black Box & White Box) & Penulisan BAB IV *(Selesai — Approved)*
+- [x] Eksekusi & dokumentasi Black Box Testing seluruh fungsionalitas ([black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md))
+- [x] Eksekusi & dokumentasi White Box Testing (pencocokan tahap demi tahap TOPSIS sistem vs manual) ([white_box_testing.md](file:///C:/Skripsi_maul/docs/white_box_testing.md))
+- [x] Ambil screenshot aplikasi berjalan (`docs/screenshots/01_login.png` s.d. `07_cetak_laporan_pdf.png`)
+- [x] Tulis & update **BAB IV** pada dokumen `.docx` ([Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx))
+- [x] **Approval User untuk Phase 3** → Commit → *Ganti ke New Conversation untuk Phase 4*
 
-### Phase 4: Finalisasi BAB V, Abstrak, & Persiapan Sidang *(New Conversation)*
+### Phase 4: Finalisasi BAB V, Abstrak, & Persiapan Sidang *(Sedang Dikerjakan)*
 - [ ] Tulis **BAB V (Kesimpulan & Saran)** pada dokumen `.docx`
 - [ ] Lengkapi **ABSTRAK** & **ABSTRACT**
 - [ ] Periksa Daftar Isi, Daftar Tabel, Daftar Gambar, Daftar Pustaka, dan konsistensi seluruh bab
