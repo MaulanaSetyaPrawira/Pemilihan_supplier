@@ -67,19 +67,29 @@
             <h2 class="h2-section mb-0">Ringkasan Rekomendasi Supplier Terbaru per Jenis Ikan</h2>
             <span class="text-caption">Terakhir diperbarui: {{ FormatHelper::tanggal($terakhirDiperbarui) }}</span>
         </div>
-        <a href="{{ route('penilaian.index') }}" class="btn btn-primary btn-sm">
-            <i class="ph ph-plus"></i> Mulai Penilaian Baru
-        </a>
+        @if (auth()->user()?->isAdmin())
+            <a href="{{ route('penilaian.index') }}" class="btn btn-primary btn-sm">
+                <i class="ph ph-plus"></i> Mulai Penilaian Baru
+            </a>
+        @else
+            <a href="{{ route('hasil.index') }}" class="btn btn-outline-primary btn-sm">
+                <i class="ph ph-chart-bar"></i> Lihat Hasil &amp; Laporan
+            </a>
+        @endif
     </div>
 
     @if ($rekomendasiTerbaru->isEmpty())
         <div class="empty-state">
             <i class="ph-duotone ph-clipboard-text mb-2 d-block"></i>
             <h3 class="h3-table mb-1">Belum Ada Hasil Penilaian TOPSIS</h3>
-            <p class="mb-3">Mulai penilaian supplier berdasarkan jenis ikan untuk melihat rekomendasi peringkat terbaik.</p>
-            <a href="{{ route('penilaian.index') }}" class="btn btn-primary">
-                <i class="ph ph-clipboard-text"></i> Input Penilaian TOPSIS
-            </a>
+            @if (auth()->user()?->isAdmin())
+                <p class="mb-3">Mulai penilaian supplier berdasarkan jenis ikan untuk melihat rekomendasi peringkat terbaik.</p>
+                <a href="{{ route('penilaian.index') }}" class="btn btn-primary">
+                    <i class="ph ph-clipboard-text"></i> Input Penilaian TOPSIS
+                </a>
+            @else
+                <p class="mb-0">Belum ada hasil perhitungan TOPSIS yang tersedia. Silakan hubungi Admin untuk melakukan penilaian.</p>
+            @endif
         </div>
     @else
         <div class="table-responsive">

@@ -19,18 +19,21 @@ class PenilaianDanLaporanTest extends TestCase
 
     private User $pemilik;
 
+    private User $admin;
+
     protected function setUp(): void
     {
         parent::setUp();
         $this->seed([UserSeeder::class, MasterDataSeeder::class, SamplePenilaianSeeder::class]);
         $this->pemilik = User::where('role', 'pemilik')->firstOrFail();
+        $this->admin = User::where('role', 'admin')->firstOrFail();
     }
 
     public function test_halaman_penilaian_menampilkan_peringatan_duplikat_periode(): void
     {
         $salem = JenisIkan::where('nama_ikan', 'Salem')->firstOrFail();
 
-        $response = $this->actingAs($this->pemilik)->get('/penilaian?jenis_ikan_id=' . $salem->id . '&periode=November+2026');
+        $response = $this->actingAs($this->admin)->get('/penilaian?jenis_ikan_id=' . $salem->id . '&periode=November+2026');
         $response->assertStatus(200);
         $response->assertSee('Periode ini sudah dinilai pada');
         $response->assertSee('S04');
@@ -53,7 +56,7 @@ class PenilaianDanLaporanTest extends TestCase
             }
         }
 
-        $response = $this->actingAs($this->pemilik)->post('/penilaian/hitung', [
+        $response = $this->actingAs($this->admin)->post('/penilaian/hitung', [
             'jenis_ikan_id' => $layang->id,
             'periode' => 'Desember 2026',
             'nilai' => $nilai,

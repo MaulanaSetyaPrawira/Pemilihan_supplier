@@ -7,8 +7,9 @@
   - [SupplierTest.php](file:///C:/Skripsi_maul/app/tests/Feature/SupplierTest.php)
   - [KriteriaBobotTest.php](file:///C:/Skripsi_maul/app/tests/Feature/KriteriaBobotTest.php)
   - [PenilaianDanLaporanTest.php](file:///C:/Skripsi_maul/app/tests/Feature/PenilaianDanLaporanTest.php)
+  - [UserManagementTest.php](file:///C:/Skripsi_maul/app/tests/Feature/UserManagementTest.php)
 - **Framework Pengujian:** PHPUnit 12.5.45 (Laravel Feature Test, `RefreshDatabase`)
-- **Hasil Eksekusi:** **13 Feature Tests PASSED** (bagian dari total 17 tests / 303 assertions).
+- **Hasil Eksekusi:** **17 Feature Tests PASSED** (bagian dari total **21 tests / 326 assertions** termasuk 4 Unit Tests TOPSIS).
 
 ---
 
@@ -22,13 +23,15 @@
 | BB-04 | Login Gagal | Login menggunakan password salah | Email `admin@rumahcue.id`, Password `salah123` | Login ditolak, kembali ke `/login`, muncul error validasi pada `email`, tetap guest. | Redirect ke `/login`, session error `email`, status guest. | **Valid** |
 | BB-05 | Ganti Password | Mengganti password saat sudah login | `current_password`: `password123`, `password`: `baru12345` | Password tersimpan dalam hash baru, redirect ke `/dashboard`. | Redirect ke `/dashboard`, hash `baru12345` terverifikasi di DB. | **Valid** |
 | BB-06 | Dashboard & Hasil | Mengakses dashboard dan halaman hasil setelah login | Login user lalu `GET /dashboard` dan `GET /hasil` | Kedua halaman tampil normal (HTTP 200). | HTTP 200 pada kedua halaman. | **Valid** |
-| BB-07 | Pencarian & Pagination Supplier | Menampilkan daftar supplier, pencarian server, dan autocomplete | `GET /suppliers`, `?cari=Andrian`, `GET /suppliers/suggest?q=mitr` | Daftar tampil dengan kode `S01`, filter `Andrian` hanya tampilkan `S04`, suggest kembalikan JSON `S02`. | HTTP 200, filter & JSON suggest akurat. | **Valid** |
-| BB-08 | CRUD Master Supplier | Tambah (`S26`), validasi kode duplikat, ubah status, dan hapus supplier | Form supplier lengkap (`kode_supplier`, `nama_supplier`, `jenis_ikan_ids`, dll.) | Data tersimpan di DB, duplikat kode ditolak error validasi, update & delete berhasil. | Semua operasi Create, Validation, Update, dan Delete berhasil sesuai ekspektasi. | **Valid** |
-| BB-09 | Pembaharuan Bobot Kriteria (Pemilik) | Pemilik memperbarui skor kepentingan 5 kriteria sekaligus | Role `pemilik`, `POST /kriteria/bobot` dengan seluruh skor = `4` | Bobot normalisasi otomatis dihitung ulang ($4/20 = 0.2000$) dan tersimpan. | Redirect ke `/kriteria`, seluruh kriteria memiliki `bobot_normalisasi = 0.2000`. | **Valid** |
-| BB-10 | Kontrol Akses Role (RBAC) | Admin mencoba mengubah bobot atau menambah kriteria baru | Role `admin`, `POST /kriteria/bobot` dan `POST /kriteria` | Akses ditolak dengan halaman error HTTP 403 (*Forbidden*). | Kedua permintaan mengembalikan HTTP 403. | **Valid** |
-| BB-11 | Halaman Penilaian & Filter Jenis Ikan | Memilih jenis ikan `Salem` dan periode `November 2026` | `GET /penilaian?jenis_ikan_id=...&periode=November+2026` | Hanya tampilkan 15 supplier penyedia Ikan Salem (`S04` tampil, `S01` tidak tampil) + peringatan periode sudah pernah dinilai. | HTTP 200, filter supplier akurat dan peringatan duplikat periode muncul. | **Valid** |
-| BB-12 | Proses Hitung TOPSIS | Input nilai 5 kriteria untuk supplier Ikan `Layang` periode `Desember 2026` | `POST /penilaian/hitung` dengan nilai matriks lengkap | Perhitungan TOPSIS dijalankan, hasil peringkat & `bobot_snapshot` tersimpan di `hasil_topsis`, redirect ke `/hasil`. | Redirect ke `/hasil`, peringkat 1 & `bobot_snapshot` tersimpan di DB. | **Valid** |
-| BB-13 | Cetak Laporan PDF | Mengunduh laporan rekomendasi supplier Ikan `Salem` periode `November 2026` | `GET /laporan/cetak-pdf?jenis_ikan_id=...&periode=November+2026` | Mengembalikan dokumen PDF valid (`application/pdf`). | HTTP 200 dengan header `Content-Type: application/pdf`. | **Valid** |
+| BB-07 | Pencarian & Pagination Supplier | Menampilkan daftar supplier, pencarian server, dan autocomplete | `GET /suppliers`, `?cari=Andrian`, `GET /suppliers/suggest?q=mitr` (role `admin`) | Daftar tampil dengan kode `S01`, filter `Andrian` hanya tampilkan `S04`, suggest kembalikan JSON `S02`. | HTTP 200, filter & JSON suggest akurat. | **Valid** |
+| BB-08 | CRUD Master Supplier | Tambah (`S26`), validasi kode duplikat, ubah status, dan hapus supplier | Form supplier lengkap oleh role `admin` | Data tersimpan di DB, duplikat kode ditolak error validasi, update & delete berhasil. | Semua operasi Create, Validation, Update, dan Delete berhasil sesuai ekspektasi. | **Valid** |
+| BB-09 | Pembaharuan Bobot Kriteria (Admin) | Admin memperbarui skor kepentingan 5 kriteria sekaligus | Role `admin`, `POST /kriteria/bobot` dengan seluruh skor = `4` | Bobot normalisasi otomatis dihitung ulang ($4/20 = 0.2000$) dan tersimpan. | Redirect ke `/kriteria`, seluruh kriteria memiliki `bobot_normalisasi = 0.2000`. | **Valid** |
+| BB-10 | Kontrol Akses Role Kriteria (RBAC) | Pemilik mencoba mengakses atau mengubah bobot dan kriteria baru | Role `pemilik`, `GET /kriteria`, `POST /kriteria/bobot`, dan `POST /kriteria` | Akses ditolak dengan halaman error HTTP 403 (*Forbidden*). | Ketiga permintaan mengembalikan HTTP 403. | **Valid** |
+| BB-11 | Halaman Penilaian & Filter Jenis Ikan | Memilih jenis ikan `Salem` dan periode `November 2026` | `GET /penilaian?jenis_ikan_id=...&periode=November+2026` oleh role `admin` | Hanya tampilkan 15 supplier penyedia Ikan Salem (`S04` tampil, `S01` tidak tampil) + peringatan periode sudah pernah dinilai. | HTTP 200, filter supplier akurat dan peringatan duplikat periode muncul. | **Valid** |
+| BB-12 | Proses Hitung TOPSIS | Input nilai 5 kriteria untuk supplier Ikan `Layang` periode `Desember 2026` | `POST /penilaian/hitung` oleh role `admin` dengan nilai matriks lengkap | Perhitungan TOPSIS dijalankan, hasil peringkat & `bobot_snapshot` tersimpan di `hasil_topsis`, redirect ke `/hasil`. | Redirect ke `/hasil`, peringkat 1 & `bobot_snapshot` tersimpan di DB. | **Valid** |
+| BB-13 | Cetak Laporan PDF | Mengunduh laporan rekomendasi supplier Ikan `Salem` periode `November 2026` | `GET /laporan/cetak-pdf?jenis_ikan_id=...&periode=November+2026` (role `pemilik`/`admin`) | Mengembalikan dokumen PDF valid (`application/pdf`). | HTTP 200 dengan header `Content-Type: application/pdf`. | **Valid** |
+| BB-14 | Kelola Akun Pengguna (Admin) | Admin menambah akun baru, mengedit data akun, menghapus akun lain, dan mencoba menghapus akun sendiri | `POST /users`, `PUT /users/{id}`, `DELETE /users/{id}` oleh role `admin` | Akun baru tersimpan (password ter-hash), edit berhasil, hapus akun lain berhasil, hapus akun sendiri ditolak dengan flash `error`. | Semua operasi kelola akun dan proteksi hapus diri sendiri berjalan sesuai ekspektasi. | **Valid** |
+| BB-15 | Pembatasan Akses Pemilik (Read-Only) | Pemilik mengakses halaman hasil/laporan dan mencoba mengakses rute operasional Admin | Role `pemilik`: `GET /dashboard`, `/hasil`, `/ganti-password` vs `GET /users`, `/suppliers`, `/kriteria`, `/penilaian` | Rute dashboard, hasil, dan ganti password berhasil (HTTP 200); seluruh rute operasional Admin ditolak HTTP 403. | HTTP 200 untuk dashboard/hasil/ganti-password, dan HTTP 403 untuk rute Admin. | **Valid** |
 
 ---
 
@@ -46,8 +49,8 @@ Example (Tests\Feature\Example)
  ✔ Dashboard dan halaman hasil dapat diakses setelah login
 
 Kriteria Bobot (Tests\Feature\KriteriaBobot)
- ✔ Pemilik dapat memperbarui bobot dan normalisasi otomatis
- ✔ Admin ditolak 403 saat mengubah bobot atau kriteria
+ ✔ Admin dapat memperbarui bobot dan normalisasi otomatis
+ ✔ Pemilik ditolak 403 saat mengakses atau mengubah kriteria
 
 Penilaian Dan Laporan (Tests\Feature\PenilaianDanLaporan)
  ✔ Halaman penilaian menampilkan peringatan duplikat periode
@@ -57,4 +60,10 @@ Penilaian Dan Laporan (Tests\Feature\PenilaianDanLaporan)
 Supplier (Tests\Feature\Supplier)
  ✔ Halaman daftar supplier menampilkan pagination dan pencarian server
  ✔ Crud supplier berjalan lengkap
+
+User Management (Tests\Feature\UserManagement)
+ ✔ Admin dapat melihat dan menambah akun baru
+ ✔ Admin dapat mengedit akun tanpa dan dengan password baru
+ ✔ Admin dapat menghapus akun lain tetapi tidak dapat menghapus diri sendiri
+ ✔ Pemilik hanya bisa akses dashboard hasil laporan dan ganti password
 ```

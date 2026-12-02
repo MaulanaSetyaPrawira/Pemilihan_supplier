@@ -25,7 +25,7 @@ class KriteriaBobotTest extends TestCase
         $this->admin = User::where('role', 'admin')->firstOrFail();
     }
 
-    public function test_pemilik_dapat_memperbarui_bobot_dan_normalisasi_otomatis(): void
+    public function test_admin_dapat_memperbarui_bobot_dan_normalisasi_otomatis(): void
     {
         $kriterias = Kriteria::orderBy('kode_kriteria')->get();
         $skorInput = [];
@@ -33,7 +33,7 @@ class KriteriaBobotTest extends TestCase
             $skorInput[$k->id] = 4; // Semua skor 4 -> masing-masing bobot 0.2000
         }
 
-        $response = $this->actingAs($this->pemilik)->post('/kriteria/bobot', [
+        $response = $this->actingAs($this->admin)->post('/kriteria/bobot', [
             'skor' => $skorInput,
         ]);
 
@@ -44,16 +44,18 @@ class KriteriaBobotTest extends TestCase
         }
     }
 
-    public function test_admin_ditolak_403_saat_mengubah_bobot_atau_kriteria(): void
+    public function test_pemilik_ditolak_403_saat_mengakses_atau_mengubah_kriteria(): void
     {
         $kriteria = Kriteria::firstOrFail();
 
-        $response = $this->actingAs($this->admin)->post('/kriteria/bobot', [
+        $this->actingAs($this->pemilik)->get('/kriteria')->assertStatus(403);
+
+        $response = $this->actingAs($this->pemilik)->post('/kriteria/bobot', [
             'skor' => [$kriteria->id => 5],
         ]);
         $response->assertStatus(403);
 
-        $store = $this->actingAs($this->admin)->post('/kriteria', [
+        $store = $this->actingAs($this->pemilik)->post('/kriteria', [
             'kode_kriteria' => 'C6',
             'nama_kriteria' => 'Uji',
             'tipe' => 'benefit',

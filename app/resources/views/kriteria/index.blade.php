@@ -6,13 +6,13 @@
 @section('content')
 @php
     use App\Support\FormatHelper;
-    $isPemilik = auth()->user()->isPemilik();
+    $isPemilik = auth()->user()->isAdmin();
 @endphp
 
 @if (! $isPemilik)
     <div class="alert alert-info d-flex align-items-center gap-2 mb-3">
         <i class="ph ph-info" style="font-size: 20px;"></i>
-        <span>Mode lihat saja. Perubahan skor bobot dan kriteria hanya dapat dilakukan oleh akun <strong>Pemilik</strong>.</span>
+        <span>Mode lihat saja. Perubahan skor bobot dan kriteria hanya dapat dilakukan oleh akun <strong>Admin</strong>.</span>
     </div>
 @endif
 

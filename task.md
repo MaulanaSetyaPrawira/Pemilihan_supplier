@@ -6,17 +6,22 @@
 ---
 
 ## Status Saat Ini
-- **Phase Aktif:** `Phase 4 — Finalisasi BAB V, Abstrak, & Persiapan Sidang` *(Sedang Dikerjakan)*
-- **Status Approval:** Phase 0, Phase 1, Phase 2, dan Phase 3 telah **Approved** dan di-push ke GitHub.
-- **Progres Terbaru (1 Des 2026):**
-  - **Phase 3 Selesai (Menunggu Approval):**
-    - Eksekusi ulang seluruh PHPUnit test suite (`php artisan test --testdox`): **17 tests / 303 assertions PASSED** (3 Unit Test White Box + 13 Feature Test Black Box + 1 Example).
-    - Dokumentasi White Box Testing (analisis *Cyclomatic Complexity*, *Basis Path*, dan verifikasi tahap demi tahap TOPSIS sistem vs manual Ikan Salem 15 supplier) di [white_box_testing.md](file:///C:/Skripsi_maul/docs/white_box_testing.md).
-    - Dokumentasi Black Box Testing (13 skenario uji `BB-01` s.d. `BB-13` mencakup autentikasi, RBAC 403, CRUD supplier, bobot, penilaian TOPSIS, dan PDF) di [black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md).
-    - Pengambilan 7 *screenshot* aplikasi Laravel berjalan (`http://127.0.0.1:8000`) di `docs/screenshots/` (`01_login.png` s.d. `07_cetak_laporan_pdf.png`).
-    - Penulisan lengkap **BAB IV (Implementasi dan Pengujian)** beserta Tabel 4.1–4.6, Gambar 4.1–4.7, serta pembaruan Daftar Isi, Daftar Tabel, dan Daftar Gambar pada [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx).
+- **Phase Aktif:** `Phase 4 — Finalisasi BAB V, Abstrak, & Persiapan Sidang` *(Selesai — Menunggu Approval Final User)*
+- **Status Approval:** Phase 0, Phase 1, Phase 2, dan Phase 3 telah **Approved** dan di-push ke GitHub. Phase 4 siap direview untuk Approval Final.
+- **Progres Terbaru (2 Des 2026):**
+  - **Phase 3 Approved & Pushed (`e8e0944`)** ke GitHub.
+  - **Phase 4 Selesai (Menunggu Approval Final):**
+    - Penulisan lengkap **BAB V (Penutup: 5.1 Kesimpulan & 5.2 Saran)** pada [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx) yang menjawab seluruh rumusan masalah dan tujuan penelitian secara terukur.
+    - Penulisan lengkap **ABSTRACT** (beserta *Keywords*) dan **ABSTRAK** (beserta *Kata Kunci*).
+    - Pembaruan **DAFTAR ISI** dengan entri `BAB V PENUTUP`, `5.1 Kesimpulan`, dan `5.2 Saran`, serta verifikasi konsistensi Daftar Tabel (29 tabel), Daftar Gambar (32 gambar), dan Daftar Pustaka (18 referensi).
+  - **Pembaruan Aplikasi & Sinkronisasi RBAC (2 Des 2026):**
+    - Penambahan modul **Kelola Akun Pengguna** (`UserController`, `users/index|create|edit`) khusus untuk **Admin**.
+    - Penyederhanaan hak akses **Pemilik** (*read-only*: Dashboard, Hasil TOPSIS, Cetak Laporan PDF, Ganti Password) dan pemindahan kendali penuh operasional (Supplier, Kriteria & Bobot, Penilaian TOPSIS, Kelola Akun) ke **Admin** (`EnsureAdmin` middleware).
+    - Pembaruan `php artisan test`: **21 tests / 326 assertions PASSED** (termasuk `UserManagementTest.php`).
+    - Pembaruan diagram UML (`03_use_case`, `04c_act_kriteria`, `05c_seq_kriteria`, `05_sequence`) dan [black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md) (15 skenario Valid).
+    - Pembaruan [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx) *(menunggu file ditutup di Word untuk disimpan)*.
 - **Langkah Berikutnya:**
-  - Review & **Approve Phase 3** dari user → Commit & push ke GitHub → Buka **New Conversation** untuk **Phase 4 (Finalisasi BAB V, Abstrak, & Persiapan Sidang)**.
+  - Review & **Approve Final Phase 4** dari user → Commit & push final ke GitHub.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).
 
 ---
@@ -59,8 +64,8 @@
 - [x] Tulis & update **BAB IV** pada dokumen `.docx` ([Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx))
 - [x] **Approval User untuk Phase 3** → Commit → *Ganti ke New Conversation untuk Phase 4*
 
-### Phase 4: Finalisasi BAB V, Abstrak, & Persiapan Sidang *(Sedang Dikerjakan)*
-- [ ] Tulis **BAB V (Kesimpulan & Saran)** pada dokumen `.docx`
-- [ ] Lengkapi **ABSTRAK** & **ABSTRACT**
-- [ ] Periksa Daftar Isi, Daftar Tabel, Daftar Gambar, Daftar Pustaka, dan konsistensi seluruh bab
+### Phase 4: Finalisasi BAB V, Abstrak, & Persiapan Sidang *(Selesai — Menunggu Approval Final)*
+- [x] Tulis **BAB V (Kesimpulan & Saran)** pada dokumen `.docx`
+- [x] Lengkapi **ABSTRAK** & **ABSTRACT**
+- [x] Periksa Daftar Isi, Daftar Tabel, Daftar Gambar, Daftar Pustaka, dan konsistensi seluruh bab
 - [ ] **Approval Final User** → Commit final ke GitHub
