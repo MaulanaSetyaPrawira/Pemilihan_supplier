@@ -20,6 +20,10 @@ class TopsisService
             throw new InvalidArgumentException('Data matriks keputusan, kriteria, dan supplier tidak boleh kosong.');
         }
 
+        if (count($suppliers) < 2) {
+            throw new InvalidArgumentException('Minimal diperlukan 2 supplier aktif untuk melakukan perhitungan TOPSIS.');
+        }
+
         $normalisasi = $this->normalisasi($matriksX, $kriterias);
         $matriksR = $normalisasi['matriksR'];
         $matriksY = $this->terbobotNormalisasi($matriksR, $kriterias);

@@ -89,4 +89,39 @@ class PenilaianDanLaporanTest extends TestCase
         $response->assertStatus(200);
         $this->assertStringContainsString('application/pdf', (string) $response->headers->get('content-type'));
     }
+
+    public function test_penilaian_ditolak_jika_hanya_tersedia_satu_supplier(): void
+    {
+        $cakalang = JenisIkan::where('nama_ikan', 'Cakalang')->firstOrFail();
+        $kriterias = Kriteria::orderBy('kode_kriteria')->get();
+
+        $penyedia = Supplier::where('status', 'aktif')
+            ->whereHas('jenisIkans', fn ($q) => $q->where('jenis_ikans.id', $cakalang->id))
+            ->orderBy('kode_supplier')
+            ->get();
+
+        // Sisakan hanya 1 supplier aktif untuk jenis ikan Cakalang
+        foreach ($penyedia->slice(1) as $sup) {
+            $sup->update(['status' => 'nonaktif']);
+        }
+
+        $tunggal = $penyedia->firstOrFail();
+        $nilai = [];
+        foreach ($kriterias as $k) {
+            $nilai[$tunggal->id][$k->id] = 4;
+        }
+
+        $response = $this->actingAs($this->admin)->post('/penilaian/hitung', [
+            'jenis_ikan_id' => $cakalang->id,
+            'periode' => 'Januari 2027',
+            'nilai' => $nilai,
+        ]);
+
+        $response->assertRedirect();
+        $response->assertSessionHas('error', 'Minimal diperlukan 2 supplier aktif untuk melakukan perhitungan TOPSIS.');
+        $this->assertDatabaseMissing('hasil_topsis', [
+            'jenis_ikan_id' => $cakalang->id,
+            'periode' => 'Januari 2027',
+        ]);
+    }
 }

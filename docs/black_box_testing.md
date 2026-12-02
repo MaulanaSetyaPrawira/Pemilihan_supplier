@@ -9,7 +9,7 @@
   - [PenilaianDanLaporanTest.php](file:///C:/Skripsi_maul/app/tests/Feature/PenilaianDanLaporanTest.php)
   - [UserManagementTest.php](file:///C:/Skripsi_maul/app/tests/Feature/UserManagementTest.php)
 - **Framework Pengujian:** PHPUnit 12.5.45 (Laravel Feature Test, `RefreshDatabase`)
-- **Hasil Eksekusi:** **17 Feature Tests PASSED** (bagian dari total **21 tests / 326 assertions** termasuk 4 Unit Tests TOPSIS).
+- **Hasil Eksekusi:** **18 Feature Tests PASSED** dan **5 Unit Tests (`TopsisServiceTest`) PASSED** (total **23 tests / 331 assertions**).
 
 ---
 
@@ -32,6 +32,7 @@
 | BB-13 | Cetak Laporan PDF | Mengunduh laporan rekomendasi supplier Ikan `Salem` periode `November 2026` | `GET /laporan/cetak-pdf?jenis_ikan_id=...&periode=November+2026` (role `pemilik`/`admin`) | Mengembalikan dokumen PDF valid (`application/pdf`). | HTTP 200 dengan header `Content-Type: application/pdf`. | **Valid** |
 | BB-14 | Kelola Akun Pengguna (Admin) | Admin menambah akun baru, mengedit data akun, menghapus akun lain, dan mencoba menghapus akun sendiri | `POST /users`, `PUT /users/{id}`, `DELETE /users/{id}` oleh role `admin` | Akun baru tersimpan (password ter-hash), edit berhasil, hapus akun lain berhasil, hapus akun sendiri ditolak dengan flash `error`. | Semua operasi kelola akun dan proteksi hapus diri sendiri berjalan sesuai ekspektasi. | **Valid** |
 | BB-15 | Pembatasan Akses Pemilik (Read-Only) | Pemilik mengakses halaman hasil/laporan dan mencoba mengakses rute operasional Admin | Role `pemilik`: `GET /dashboard`, `/hasil`, `/ganti-password` vs `GET /users`, `/suppliers`, `/kriteria`, `/penilaian` | Rute dashboard, hasil, dan ganti password berhasil (HTTP 200); seluruh rute operasional Admin ditolak HTTP 403. | HTTP 200 untuk dashboard/hasil/ganti-password, dan HTTP 403 untuk rute Admin. | **Valid** |
+| BB-16 | Validasi Minimal 2 Supplier Aktif | Admin mencoba menghitung TOPSIS saat hanya tersedia 1 supplier aktif untuk jenis ikan tertentu | `POST /penilaian/hitung` oleh role `admin` pada ikan `Cakalang` dengan hanya 1 supplier aktif | Sistem menolak perhitungan (mencegah pembagian nol $0/0$ pada jarak ideal) dengan pesan error `"Minimal diperlukan 2 supplier aktif untuk melakukan perhitungan TOPSIS."` | Redirect kembali dengan flash `error` dan tidak ada data tersimpan di `hasil_topsis`. | **Valid** |
 
 ---
 
@@ -56,6 +57,7 @@ Penilaian Dan Laporan (Tests\Feature\PenilaianDanLaporan)
  ✔ Halaman penilaian menampilkan peringatan duplikat periode
  ✔ Proses hitung topsis menyimpan hasil dan mengarahkan ke halaman hasil
  ✔ Cetak laporan pdf mengembalikan file pdf
+ ✔ Penilaian ditolak jika hanya tersedia satu supplier
 
 Supplier (Tests\Feature\Supplier)
  ✔ Halaman daftar supplier menampilkan pagination dan pencarian server

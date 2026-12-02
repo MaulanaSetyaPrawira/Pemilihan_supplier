@@ -119,4 +119,17 @@ class TopsisServiceTest extends TestCase
         $this->assertSame(1, $result['hasil'][0]['peringkat']);
         $this->assertSame(2, $result['hasil'][1]['peringkat']);
     }
+
+    public function test_lempar_exception_jika_hanya_satu_supplier(): void
+    {
+        $this->expectException(InvalidArgumentException::class);
+        $this->service->hitung(
+            ['S01' => ['C1' => 4, 'C2' => 2]],
+            [
+                ['kode_kriteria' => 'C1', 'tipe' => 'benefit', 'bobot_normalisasi' => 0.5],
+                ['kode_kriteria' => 'C2', 'tipe' => 'cost', 'bobot_normalisasi' => 0.5],
+            ],
+            ['S01' => ['kode_supplier' => 'S01', 'nama_supplier' => 'Supplier 1']]
+        );
+    }
 }

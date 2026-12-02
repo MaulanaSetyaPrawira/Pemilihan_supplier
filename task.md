@@ -20,6 +20,10 @@
     - Pembaruan `php artisan test`: **21 tests / 326 assertions PASSED** (termasuk `UserManagementTest.php`).
     - Pembaruan diagram UML (`03_use_case`, `04c_act_kriteria`, `05c_seq_kriteria`, `05_sequence`) dan [black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md) (15 skenario Valid).
     - Pembaruan [Skripsi_Maulana_BAB_I_II_Revisi (1).docx](file:///C:/Skripsi_maul/Skripsi_Maulana_BAB_I_II_Revisi%20(1).docx) (BAB III, BAB IV, Tabel Kebutuhan Fungsional, Tabel 4.6 Black Box 15 skenario, serta Gambar 3.6, 3.9, 3.14).
+  - **Audit & Revisi Konsistensi 20 Poin (3 Des 2026):**
+    - Aplikasi & Test: Penyeragaman rubrik C1 (*thawing*), C3 skala 1, C4 (%) pada `topsis_dataset.json`, penambahan aturan & test minimal 2 supplier aktif (`TopsisService` & `PenilaianController`), total `php artisan test`: **23 tests / 331 assertions PASSED** (5 Unit Tests + 18 Feature Tests untuk 16 skenario Black Box BB-01 s.d. BB-16).
+    - Diagram & Docs: Pembaruan `01_erd`, `02_lrs`, `06_class` ke versi 8 tabel & `TopsisService`, serta pembaruan [black_box_testing.md](file:///C:/Skripsi_maul/docs/black_box_testing.md).
+    - Skripsi DOCX: Penyeragaman angka test, 8 tabel DB, rubrik, 25 gudang aktif, `TopsisService`, contoh simulasi Tabel 2.4–2.5, perbaikan `?` & typo, pemecahan Rumusan Masalah 3 & Batasan 1.4, pelunakan klaim, Daftar Isi otomatis, serta penambahan `[ISI: ...]` untuk data yang perlu dilengkapi user.
 - **Langkah Berikutnya:**
   - Review & **Approve Final Phase 4** dari user → Commit & push final ke GitHub.
 - **Status Git/GitHub:** Terhubung ke `https://github.com/MaulanaSetyaPrawira/Pemilihan_supplier.git` (branch `main` sudah di-push).

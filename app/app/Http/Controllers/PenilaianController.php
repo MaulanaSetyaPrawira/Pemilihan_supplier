@@ -79,6 +79,10 @@ class PenilaianController extends Controller
             return back()->withInput()->with('error', 'Supplier penyedia ikan atau kriteria belum tersedia.');
         }
 
+        if ($suppliers->count() < 2) {
+            return back()->withInput()->with('error', 'Minimal diperlukan 2 supplier aktif untuk melakukan perhitungan TOPSIS.');
+        }
+
         // Validasi kelengkapan seluruh supplier & kriteria pada sesi ini
         foreach ($suppliers as $supplier) {
             foreach ($kriterias as $kriteria) {

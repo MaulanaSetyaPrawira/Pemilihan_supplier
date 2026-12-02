@@ -76,11 +76,11 @@
     "C1": [
       {
         "score": 5,
-        "description": "Sangat Baik (Ikan beku sempurna, daging kenyal saat thawing, mata cerah, insang merah, bebas bau)"
+        "description": "Sangat Baik (Ikan beku sempurna, glazing utuh, daging padat kenyal saat thawing, bebas bau)"
       },
       {
         "score": 4,
-        "description": "Baik (Ikan beku baik, tekstur cukup kenyal, kondisi fisik segar, bau normal)"
+        "description": "Baik (Ikan beku baik, tekstur kenyal saat thawing, kondisi fisik utuh, bau normal)"
       },
       {
         "score": 3,
@@ -92,7 +92,7 @@
       },
       {
         "score": 1,
-        "description": "Sangat Kurang (Ikan tidak segar, daging lembek/rusak, bau menyengat)"
+        "description": "Sangat Kurang (Ikan tidak segar, daging lembek/rusak saat thawing, bau menyengat)"
       }
     ],
     "C2": [
@@ -136,29 +136,29 @@
       },
       {
         "score": 1,
-        "description": "Tidak Tepat Waktu (Sangat sering terlambat atau mundur ke hari berikutnya)"
+        "description": "Tidak Tepat Waktu (Sangat sering terlambat >1 hari atau pengiriman batal/mundur)"
       }
     ],
     "C4": [
       {
         "score": 5,
-        "description": "Sangat Lengkap (Stok jenis ikan terkait selalu tersedia dan mampu penuhi kebutuhan harian)"
+        "description": "Sangat Lengkap (100% kebutuhan pesanan harian terpenuhi)"
       },
       {
         "score": 4,
-        "description": "Lengkap (Stok umumnya tersedia dengan volume memadai)"
+        "description": "Lengkap (75%-99% kebutuhan pesanan terpenuhi)"
       },
       {
         "score": 3,
-        "description": "Cukup Tersedia (Stok tersedia namun sesekali terbatas)"
+        "description": "Cukup Tersedia (50%-74% kebutuhan pesanan terpenuhi)"
       },
       {
         "score": 2,
-        "description": "Kurang Tersedia (Stok terbatas, sering kekurangan volume)"
+        "description": "Kurang Tersedia (25%-49% kebutuhan pesanan terpenuhi)"
       },
       {
         "score": 1,
-        "description": "Sangat Terbatas (Stok tidak menentu dan sering kosong)"
+        "description": "Sangat Terbatas (<25% kebutuhan pesanan terpenuhi)"
       }
     ],
     "C5": [

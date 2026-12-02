@@ -3,18 +3,6 @@
     body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #0f172a; padding: 12px; }
     svg { display: block; margin: 0 auto; background: #fff; }
     </style></head><body><svg width="1100" height="640" viewBox="0 0 1100 640" xmlns="http://www.w3.org/2000/svg"><defs>
-  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
-  </marker>
-  <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-    <path d="M 0 1 L 9 5 L 0 9" fill="none" stroke="#1e293b" stroke-width="1.5"/>
-  </marker>
-  <marker id="many" viewBox="0 0 16 14" refX="14" refY="7" markerWidth="14" markerHeight="12" orient="auto">
-    <path d="M 1 7 L 14 1 M 1 7 L 14 7 M 1 7 L 14 13 M 2 1 L 2 13" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-  </marker>
-  <marker id="one" viewBox="0 0 12 14" refX="6" refY="7" markerWidth="10" markerHeight="12" orient="auto">
-    <path d="M 4 1 L 4 13 M 8 1 L 8 13" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-  </marker>
   <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
   </marker>
@@ -23,92 +11,105 @@
   </marker>
 </defs>
   <!-- users -->
-  <rect x="30" y="30" width="255" height="136" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
-  <rect x="30" y="30" width="255" height="28" rx="4" fill="#0f766e"/>
-  <text x="157" y="49" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">users</text>
-  <text x="38" y="74" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="62" y="74" font-size="10.5" font-weight="600">id</text><text x="275" y="74" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="62" y="94" font-size="10.5">name</text><text x="275" y="94" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(100)</text>
-  <text x="38" y="114" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="62" y="114" font-size="10.5">email</text><text x="275" y="114" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(100)</text>
-  <text x="62" y="134" font-size="10.5">password</text><text x="275" y="134" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
-  <text x="62" y="154" font-size="10.5">role</text><text x="275" y="154" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(20)</text>
+  <rect x="25" y="25" width="235" height="130" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="25" y="25" width="235" height="28" rx="4" fill="#0f766e"/>
+  <text x="142" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">users</text>
+  <text x="33" y="68" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="57" y="68" font-size="10.5" font-weight="600">id</text><text x="252" y="68" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="57" y="88" font-size="10.5">name</text><text x="252" y="88" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
+  <text x="33" y="108" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="57" y="108" font-size="10.5">email</text><text x="252" y="108" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
+  <text x="57" y="128" font-size="10.5">password</text><text x="252" y="128" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
+  <text x="57" y="148" font-size="10.5">role</text><text x="252" y="148" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(20)</text>
 
   <!-- suppliers -->
-  <rect x="405" y="30" width="280" height="176" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
-  <rect x="405" y="30" width="280" height="28" rx="4" fill="#0f766e"/>
-  <text x="545" y="49" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">suppliers</text>
-  <text x="413" y="74" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="438" y="74" font-size="10.5" font-weight="600">id</text><text x="675" y="74" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="413" y="94" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="438" y="94" font-size="10.5">kode_supplier</text><text x="675" y="94" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
-  <text x="438" y="114" font-size="10.5">nama_supplier</text><text x="675" y="114" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(120)</text>
-  <text x="438" y="134" font-size="10.5">alamat</text><text x="675" y="134" text-anchor="end" font-size="9.5" fill="#64748b">TEXT</text>
-  <text x="438" y="154" font-size="10.5">no_telepon</text><text x="675" y="154" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(20)</text>
-  <text x="438" y="174" font-size="10.5">jenis_ikan</text><text x="675" y="174" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
-  <text x="438" y="194" font-size="10.5">status</text><text x="675" y="194" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(20)</text>
+  <rect x="305" y="25" width="250" height="150" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="305" y="25" width="250" height="28" rx="4" fill="#0f766e"/>
+  <text x="430" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">suppliers</text>
+  <text x="313" y="68" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="337" y="68" font-size="10.5" font-weight="600">id</text><text x="547" y="68" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="313" y="88" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="337" y="88" font-size="10.5">kode_supplier</text><text x="547" y="88" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
+  <text x="337" y="108" font-size="10.5">nama_supplier</text><text x="547" y="108" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(120)</text>
+  <text x="337" y="128" font-size="10.5">alamat</text><text x="547" y="128" text-anchor="end" font-size="9.5" fill="#64748b">TEXT</text>
+  <text x="337" y="148" font-size="10.5">no_telepon</text><text x="547" y="148" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(20)</text>
+  <text x="337" y="168" font-size="10.5">status</text><text x="547" y="168" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(20)</text>
+
+  <!-- supplier_ikan -->
+  <rect x="605" y="25" width="205" height="106" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="605" y="25" width="205" height="28" rx="4" fill="#0f766e"/>
+  <text x="707" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">supplier_ikan</text>
+  <text x="613" y="68" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="637" y="68" font-size="10.5" font-weight="600">id</text><text x="802" y="68" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="613" y="88" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="637" y="88" font-size="10.5">supplier_id</text><text x="802" y="88" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="613" y="108" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="637" y="108" font-size="10.5">jenis_ikan_id</text><text x="802" y="108" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+
+  <!-- jenis_ikans -->
+  <rect x="855" y="25" width="220" height="106" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="855" y="25" width="220" height="28" rx="4" fill="#0f766e"/>
+  <text x="965" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">jenis_ikans</text>
+  <text x="863" y="68" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="887" y="68" font-size="10.5" font-weight="600">id</text><text x="1067" y="68" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="863" y="88" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="887" y="88" font-size="10.5">kode_ikan</text><text x="1067" y="88" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
+  <text x="887" y="108" font-size="10.5">nama_ikan</text><text x="1067" y="108" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(50)</text>
 
   <!-- kriterias -->
-  <rect x="30" y="270" width="265" height="156" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
-  <rect x="30" y="270" width="265" height="28" rx="4" fill="#0f766e"/>
-  <text x="162" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">kriterias</text>
-  <text x="38" y="314" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="62" y="314" font-size="10.5" font-weight="600">id</text><text x="285" y="314" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="38" y="334" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="62" y="334" font-size="10.5">kode_kriteria</text><text x="285" y="334" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
-  <text x="62" y="354" font-size="10.5">nama_kriteria</text><text x="285" y="354" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(100)</text>
-  <text x="62" y="374" font-size="10.5">tipe</text><text x="285" y="374" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
-  <text x="62" y="394" font-size="10.5">skor_kepentingan</text><text x="285" y="394" text-anchor="end" font-size="9.5" fill="#64748b">INT(11)</text>
-  <text x="62" y="414" font-size="10.5">bobot_normalisasi</text><text x="285" y="414" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(8,4)</text>
+  <rect x="25" y="245" width="245" height="150" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="25" y="245" width="245" height="28" rx="4" fill="#0f766e"/>
+  <text x="147" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">kriterias</text>
+  <text x="33" y="288" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="57" y="288" font-size="10.5" font-weight="600">id</text><text x="262" y="288" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="33" y="308" font-size="10" font-weight="700" fill="#047857">UQ</text><text x="57" y="308" font-size="10.5">kode_kriteria</text><text x="262" y="308" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
+  <text x="57" y="328" font-size="10.5">nama_kriteria</text><text x="262" y="328" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(120)</text>
+  <text x="57" y="348" font-size="10.5">tipe</text><text x="262" y="348" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(10)</text>
+  <text x="57" y="368" font-size="10.5">skor_kepentingan</text><text x="262" y="368" text-anchor="end" font-size="9.5" fill="#64748b">TINYINT</text>
+  <text x="57" y="388" font-size="10.5">bobot_normalisasi</text><text x="262" y="388" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(8,4)</text>
 
   <!-- sub_kriterias -->
-  <rect x="30" y="480" width="265" height="116" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
-  <rect x="30" y="480" width="265" height="28" rx="4" fill="#0f766e"/>
-  <text x="162" y="499" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">sub_kriterias</text>
-  <text x="38" y="524" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="62" y="524" font-size="10.5" font-weight="600">id</text><text x="285" y="524" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="38" y="544" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="62" y="544" font-size="10.5">kriteria_id</text><text x="285" y="544" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="62" y="564" font-size="10.5">nilai</text><text x="285" y="564" text-anchor="end" font-size="9.5" fill="#64748b">INT(11)</text>
-  <text x="62" y="584" font-size="10.5">keterangan</text><text x="285" y="584" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
+  <rect x="25" y="455" width="245" height="114" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="25" y="455" width="245" height="28" rx="4" fill="#0f766e"/>
+  <text x="147" y="474" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">sub_kriterias</text>
+  <text x="33" y="498" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="57" y="498" font-size="10.5" font-weight="600">id</text><text x="262" y="498" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="33" y="518" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="57" y="518" font-size="10.5">kriteria_id</text><text x="262" y="518" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="57" y="538" font-size="10.5">nilai</text><text x="262" y="538" text-anchor="end" font-size="9.5" fill="#64748b">TINYINT</text>
+  <text x="57" y="558" font-size="10.5">keterangan</text><text x="262" y="558" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(255)</text>
 
   <!-- penilaians -->
-  <rect x="405" y="270" width="280" height="176" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
-  <rect x="405" y="270" width="280" height="28" rx="4" fill="#0f766e"/>
-  <text x="545" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">penilaians</text>
-  <text x="413" y="314" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="438" y="314" font-size="10.5" font-weight="600">id</text><text x="675" y="314" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="438" y="334" font-size="10.5">periode</text><text x="675" y="334" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(30)</text>
-  <text x="438" y="354" font-size="10.5">jenis_ikan</text><text x="675" y="354" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(50)</text>
-  <text x="413" y="374" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="438" y="374" font-size="10.5">supplier_id</text><text x="675" y="374" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="413" y="394" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="438" y="394" font-size="10.5">kriteria_id</text><text x="675" y="394" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="413" y="414" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="438" y="414" font-size="10.5">user_id</text><text x="675" y="414" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="438" y="434" font-size="10.5">nilai</text><text x="675" y="434" text-anchor="end" font-size="9.5" fill="#64748b">INT(11)</text>
+  <rect x="360" y="245" width="265" height="172" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="360" y="245" width="265" height="28" rx="4" fill="#0f766e"/>
+  <text x="492" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">penilaians</text>
+  <text x="368" y="288" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="392" y="288" font-size="10.5" font-weight="600">id</text><text x="617" y="288" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="392" y="308" font-size="10.5">periode</text><text x="617" y="308" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(50)</text>
+  <text x="368" y="328" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="392" y="328" font-size="10.5">jenis_ikan_id</text><text x="617" y="328" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="368" y="348" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="392" y="348" font-size="10.5">supplier_id</text><text x="617" y="348" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="368" y="368" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="392" y="368" font-size="10.5">kriteria_id</text><text x="617" y="368" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="368" y="388" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="392" y="388" font-size="10.5">user_id</text><text x="617" y="388" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="392" y="408" font-size="10.5">nilai</text><text x="617" y="408" text-anchor="end" font-size="9.5" fill="#64748b">TINYINT</text>
 
   <!-- hasil_topsis -->
-  <rect x="780" y="270" width="290" height="196" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
-  <rect x="780" y="270" width="290" height="28" rx="4" fill="#0f766e"/>
-  <text x="925" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">hasil_topsis</text>
-  <text x="788" y="314" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="814" y="314" font-size="10.5" font-weight="600">id</text><text x="1060" y="314" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="814" y="334" font-size="10.5">periode</text><text x="1060" y="334" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(30)</text>
-  <text x="814" y="354" font-size="10.5">jenis_ikan</text><text x="1060" y="354" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(50)</text>
-  <text x="788" y="374" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="814" y="374" font-size="10.5">supplier_id</text><text x="1060" y="374" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT(20)</text>
-  <text x="814" y="394" font-size="10.5">d_plus</text><text x="1060" y="394" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(10,6)</text>
-  <text x="814" y="414" font-size="10.5">d_minus</text><text x="1060" y="414" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(10,6)</text>
-  <text x="814" y="434" font-size="10.5">nilai_preferensi</text><text x="1060" y="434" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(10,6)</text>
-  <text x="814" y="454" font-size="10.5">peringkat</text><text x="1060" y="454" text-anchor="end" font-size="9.5" fill="#64748b">INT(11)</text>
+  <rect x="780" y="245" width="295" height="212" rx="4" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="780" y="245" width="295" height="28" rx="4" fill="#0f766e"/>
+  <text x="927" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">hasil_topsis</text>
+  <text x="788" y="288" font-size="10" font-weight="700" fill="#b45309">PK</text><text x="812" y="288" font-size="10.5" font-weight="600">id</text><text x="1067" y="288" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="812" y="308" font-size="10.5">periode</text><text x="1067" y="308" text-anchor="end" font-size="9.5" fill="#64748b">VARCHAR(50)</text>
+  <text x="788" y="328" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="812" y="328" font-size="10.5">jenis_ikan_id</text><text x="1067" y="328" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="788" y="348" font-size="10" font-weight="700" fill="#1d4ed8">FK</text><text x="812" y="348" font-size="10.5">supplier_id</text><text x="1067" y="348" text-anchor="end" font-size="9.5" fill="#64748b">BIGINT</text>
+  <text x="812" y="368" font-size="10.5">d_plus</text><text x="1067" y="368" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(10,6)</text>
+  <text x="812" y="388" font-size="10.5">d_minus</text><text x="1067" y="388" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(10,6)</text>
+  <text x="812" y="408" font-size="10.5">nilai_preferensi</text><text x="1067" y="408" text-anchor="end" font-size="9.5" fill="#64748b">DECIMAL(10,6)</text>
+  <text x="812" y="428" font-size="10.5">peringkat</text><text x="1067" y="428" text-anchor="end" font-size="9.5" fill="#64748b">INT UNSIGNED</text>
+  <text x="812" y="448" font-size="10.5">bobot_snapshot</text><text x="1067" y="448" text-anchor="end" font-size="9.5" fill="#64748b">JSON</text>
 
   <!-- Arrows -->
-  <path d="M 162 426 L 162 480" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
-  <text x="172" y="458" font-size="10" font-weight="700" fill="#0f766e">1 → N</text>
+  <path d="M 555 88 L 605 88" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 855 108 L 810 108" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 147 395 L 147 455" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <text x="155" y="430" font-size="10" font-weight="700" fill="#0f766e">1 → N</text>
 
-  <path d="M 285 110 L 340 110 L 340 335 L 405 335" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
-  <text x="372" y="327" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">1 → N</text>
+  <path d="M 260 100 L 300 100 L 300 388 L 360 388" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 430 175 L 430 245" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 270 368 L 360 368" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 965 131 L 965 245" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 855 131 L 690 195 L 560 245" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
+  <path d="M 555 155 L 710 215 L 780 348" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
 
-  <path d="M 545 206 L 545 270" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
-  <text x="555" y="242" font-size="10" font-weight="700" fill="#0f766e">1 → N</text>
-
-  <path d="M 295 390 L 405 390" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
-  <text x="350" y="382" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">1 → N</text>
-
-  <path d="M 685 118 L 925 118 L 925 270" fill="none" stroke="#0f766e" stroke-width="1.6" marker-start="url(#one-teal)" marker-end="url(#arrow-teal)"/>
-  <text x="805" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">1 → N</text>
-
-  <rect x="360" y="510" width="710" height="75" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
-  <text x="378" y="534" font-size="11.5" font-weight="700">Keterangan Simbol Logical Record Structure (LRS — 6 Tabel MySQL):</text>
-  <text x="378" y="558" font-size="11" fill="#b45309" font-weight="700">PK</text><text x="400" y="558" font-size="11">= Primary Key</text>
-  <text x="510" y="558" font-size="11" fill="#1d4ed8" font-weight="700">FK</text><text x="532" y="558" font-size="11">= Foreign Key</text>
-  <text x="645" y="558" font-size="11" fill="#047857" font-weight="700">UQ</text><text x="669" y="558" font-size="11">= Unique Key</text>
-  <text x="775" y="558" font-size="11" fill="#0f766e" font-weight="700">1 → N</text><text x="815" y="558" font-size="11">= Kardinalitas One-to-Many</text>
+  <rect x="330" y="510" width="745" height="75" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="348" y="534" font-size="11.5" font-weight="700">Keterangan Simbol Logical Record Structure (LRS — 8 Tabel MySQL):</text>
+  <text x="348" y="558" font-size="11" fill="#b45309" font-weight="700">PK</text><text x="370" y="558" font-size="11">= Primary Key</text>
+  <text x="480" y="558" font-size="11" fill="#1d4ed8" font-weight="700">FK</text><text x="502" y="558" font-size="11">= Foreign Key</text>
+  <text x="615" y="558" font-size="11" fill="#047857" font-weight="700">UQ</text><text x="639" y="558" font-size="11">= Unique Key</text>
+  <text x="745" y="558" font-size="11" fill="#0f766e" font-weight="700">1 → N</text><text x="785" y="558" font-size="11">= Kardinalitas One-to-Many</text>
 </svg></body></html>
