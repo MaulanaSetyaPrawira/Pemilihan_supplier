@@ -44,23 +44,24 @@ class KriteriaBobotTest extends TestCase
         }
     }
 
-    public function test_pemilik_ditolak_403_saat_mengakses_atau_mengubah_kriteria(): void
+    public function test_pemilik_juga_dapat_mengakses_dan_mengubah_kriteria_serta_bobot(): void
     {
         $kriteria = Kriteria::firstOrFail();
 
-        $this->actingAs($this->pemilik)->get('/kriteria')->assertStatus(403);
+        $this->actingAs($this->pemilik)->get('/kriteria')->assertStatus(200);
 
         $response = $this->actingAs($this->pemilik)->post('/kriteria/bobot', [
             'skor' => [$kriteria->id => 5],
         ]);
-        $response->assertStatus(403);
+        $response->assertRedirect('/kriteria');
 
         $store = $this->actingAs($this->pemilik)->post('/kriteria', [
             'kode_kriteria' => 'C6',
-            'nama_kriteria' => 'Uji',
+            'nama_kriteria' => 'Uji Pemilik',
             'tipe' => 'benefit',
             'skor_kepentingan' => 3,
         ]);
-        $store->assertStatus(403);
+        $store->assertRedirect('/kriteria');
+        $this->assertDatabaseHas('kriterias', ['kode_kriteria' => 'C6']);
     }
 }

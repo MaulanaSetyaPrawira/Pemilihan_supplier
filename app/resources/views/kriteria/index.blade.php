@@ -6,7 +6,7 @@
 @section('content')
 @php
     use App\Support\FormatHelper;
-    $isPemilik = auth()->user()->isAdmin();
+    $isPemilik = auth()->user()->isAdmin() || auth()->user()->isPemilik();
 @endphp
 
 @if (! $isPemilik)

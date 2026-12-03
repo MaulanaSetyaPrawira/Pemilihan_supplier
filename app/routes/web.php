@@ -28,18 +28,18 @@ Route::middleware('auth')->group(function (): void {
     Route::get('/hasil', [HasilTopsisController::class, 'index'])->name('hasil.index');
     Route::get('/laporan/cetak-pdf', [LaporanController::class, 'cetakPdf'])->name('laporan.cetak-pdf');
 
+    Route::get('/kriteria', [KriteriaController::class, 'index'])->name('kriteria.index');
+    Route::post('/kriteria/bobot', [KriteriaController::class, 'updateBobot'])->name('kriteria.bobot');
+    Route::post('/kriteria', [KriteriaController::class, 'store'])->name('kriteria.store');
+    Route::put('/kriteria/{kriteria}', [KriteriaController::class, 'update'])->name('kriteria.update');
+    Route::delete('/kriteria/{kriteria}', [KriteriaController::class, 'destroy'])->name('kriteria.destroy');
+    Route::put('/kriteria/{kriteria}/sub-kriteria', [KriteriaController::class, 'updateSubKriteria'])->name('kriteria.sub.update');
+
     Route::middleware('admin')->group(function (): void {
         Route::resource('users', UserController::class)->except(['show']);
 
         Route::get('/suppliers/suggest', [SupplierController::class, 'suggest'])->name('suppliers.suggest');
         Route::resource('suppliers', SupplierController::class)->except(['show']);
-
-        Route::get('/kriteria', [KriteriaController::class, 'index'])->name('kriteria.index');
-        Route::post('/kriteria/bobot', [KriteriaController::class, 'updateBobot'])->name('kriteria.bobot');
-        Route::post('/kriteria', [KriteriaController::class, 'store'])->name('kriteria.store');
-        Route::put('/kriteria/{kriteria}', [KriteriaController::class, 'update'])->name('kriteria.update');
-        Route::delete('/kriteria/{kriteria}', [KriteriaController::class, 'destroy'])->name('kriteria.destroy');
-        Route::put('/kriteria/{kriteria}/sub-kriteria', [KriteriaController::class, 'updateSubKriteria'])->name('kriteria.sub.update');
 
         Route::get('/penilaian', [PenilaianController::class, 'index'])->name('penilaian.index');
         Route::post('/penilaian/hitung', [PenilaianController::class, 'hitungTopsis'])->name('penilaian.hitung');

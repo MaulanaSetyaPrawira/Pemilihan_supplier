@@ -77,15 +77,15 @@ class UserManagementTest extends TestCase
         $this->assertDatabaseHas('users', ['id' => $this->admin->id]);
     }
 
-    public function test_pemilik_hanya_bisa_akses_dashboard_hasil_laporan_dan_ganti_password(): void
+    public function test_pemilik_hanya_bisa_akses_dashboard_kriteria_hasil_laporan_dan_ganti_password(): void
     {
         $this->actingAs($this->pemilik)->get('/dashboard')->assertStatus(200);
+        $this->actingAs($this->pemilik)->get('/kriteria')->assertStatus(200);
         $this->actingAs($this->pemilik)->get('/hasil')->assertStatus(200);
         $this->actingAs($this->pemilik)->get('/ganti-password')->assertStatus(200);
 
         $this->actingAs($this->pemilik)->get('/users')->assertStatus(403);
         $this->actingAs($this->pemilik)->get('/suppliers')->assertStatus(403);
-        $this->actingAs($this->pemilik)->get('/kriteria')->assertStatus(403);
         $this->actingAs($this->pemilik)->get('/penilaian')->assertStatus(403);
     }
 }

@@ -8,7 +8,7 @@ class StoreKriteriaRequest extends FormRequest
 {
     public function authorize(): bool
     {
-        return $this->user()?->isAdmin() ?? false;
+        return ($this->user()?->isAdmin() || $this->user()?->isPemilik()) ?? false;
     }
 
     public function rules(): array

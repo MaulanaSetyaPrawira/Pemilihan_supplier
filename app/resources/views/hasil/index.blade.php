@@ -52,9 +52,11 @@
         <i class="ph-duotone ph-chart-bar mb-2 d-block"></i>
         <h3 class="h3-table mb-1">Belum Ada Hasil Perhitungan TOPSIS</h3>
         <p class="mb-3">Belum ada sesi penilaian yang sesuai filter atau belum ada perhitungan TOPSIS yang disimpan.</p>
-        <a href="{{ route('penilaian.index') }}" class="btn btn-primary">
-            <i class="ph ph-clipboard-text"></i> Mulai Penilaian TOPSIS
-        </a>
+        @if (auth()->user()?->isAdmin())
+            <a href="{{ route('penilaian.index') }}" class="btn btn-primary">
+                <i class="ph ph-clipboard-text"></i> Mulai Penilaian TOPSIS
+            </a>
+        @endif
     </div>
 @else
     <!-- Kartu Kesimpulan -->
@@ -70,6 +72,10 @@
                         Jenis Ikan: <strong>{{ $selectedIkan->nama_ikan ?? '-' }}</strong>
                         · Periode: <strong>{{ $selectedPeriode }}</strong>
                         · Terakhir diperbarui: {{ FormatHelper::tanggal($tanggalHitung) }}
+                    </div>
+                    <div class="text-caption mt-1">
+                        <i class="ph ph-map-pin"></i> {{ $terbaik->supplier->alamat ?? '-' }}
+                        · <i class="ph ph-phone"></i> <strong>{{ $terbaik->supplier->no_telepon ?? '-' }}</strong>
                     </div>
                 </div>
                 <div class="col-12 col-md-4 text-md-end">
@@ -94,6 +100,8 @@
                         <th style="width: 90px;">Peringkat</th>
                         <th>Kode</th>
                         <th>Nama Supplier</th>
+                        <th>Alamat</th>
+                        <th>No. Telepon</th>
                         <th class="text-end">Jarak Ideal Positif (Di+)</th>
                         <th class="text-end">Jarak Ideal Negatif (Di-)</th>
                         <th class="text-end">Nilai Preferensi (Vi)</th>
@@ -110,7 +118,9 @@
                                 @endif
                             </td>
                             <td class="tabular-nums">{{ $row->supplier->kode_supplier ?? '-' }}</td>
-                            <td>{{ $row->supplier->nama_supplier ?? '-' }}</td>
+                            <td class="fw-semibold">{{ $row->supplier->nama_supplier ?? '-' }}</td>
+                            <td class="text-caption">{{ $row->supplier->alamat ?? '-' }}</td>
+                            <td class="tabular-nums text-nowrap">{{ $row->supplier->no_telepon ?? '-' }}</td>
                             <td class="text-end tabular-nums">{{ FormatHelper::angka($row->d_plus) }}</td>
                             <td class="text-end tabular-nums">{{ FormatHelper::angka($row->d_minus) }}</td>
                             <td class="text-end tabular-nums fw-bold">{{ FormatHelper::angka($row->nilai_preferensi) }}</td>

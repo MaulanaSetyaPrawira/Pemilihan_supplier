@@ -77,6 +77,7 @@
 <body>
 @php
     use App\Support\FormatHelper;
+    $terbaik = $hasilList->firstWhere('peringkat', 1) ?? $hasilList->first();
 @endphp
 
 <div class="header">
@@ -98,6 +99,20 @@
         <td>: {{ FormatHelper::tanggal($tanggalHitung) }}</td>
     </tr>
 </table>
+
+@if ($terbaik && $terbaik->supplier)
+    <div class="bobot-box" style="background-color: #FEF3C7; border-color: #F59E0B; margin-bottom: 12px;">
+        <div style="font-size: 11px; margin-bottom: 4px;">
+            <strong>Rekomendasi Supplier Terbaik (#1): {{ $terbaik->supplier->kode_supplier }} - {{ $terbaik->supplier->nama_supplier }}</strong>
+            (Preferensi Vi: {{ FormatHelper::angka($terbaik->nilai_preferensi) }})
+        </div>
+        <div>
+            <strong>Alamat:</strong> {{ $terbaik->supplier->alamat ?? '-' }}
+            &nbsp;|&nbsp;
+            <strong>No. Telepon:</strong> {{ $terbaik->supplier->no_telepon ?? '-' }}
+        </div>
+    </div>
+@endif
 
 <table class="data">
     <thead>

@@ -8,10 +8,14 @@
         <i class="ph ph-buildings"></i>
         <span>Data Supplier</span>
     </a>
-    <a href="{{ route('kriteria.index') }}" class="sidebar-link {{ request()->routeIs('kriteria.*') ? 'active' : '' }}">
-        <i class="ph ph-sliders-horizontal"></i>
-        <span>Kriteria &amp; Bobot</span>
-    </a>
+@endif
+
+<a href="{{ route('kriteria.index') }}" class="sidebar-link {{ request()->routeIs('kriteria.*') ? 'active' : '' }}">
+    <i class="ph ph-sliders-horizontal"></i>
+    <span>Kriteria &amp; Bobot</span>
+</a>
+
+@if (auth()->user()?->isAdmin())
     <a href="{{ route('penilaian.index') }}" class="sidebar-link {{ request()->routeIs('penilaian.*') ? 'active' : '' }}">
         <i class="ph ph-clipboard-text"></i>
         <span>Penilaian TOPSIS</span>
